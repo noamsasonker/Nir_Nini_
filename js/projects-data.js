@@ -45,8 +45,8 @@ const portfolioData = {
       id: "project-modern-villa",
       number: "01",
       title: { 
-        he: "וילת מגורים מודרנית ופיתוח שטח", 
-        en: "Modern Private Villa & Landscape" 
+        he: "וילת מגורים מודרנית ופיתוח שטח 3D", 
+        en: "Modern Private Villa & Landscape 3D" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -131,8 +131,8 @@ const portfolioData = {
       id: "project-luxury-estate",
       number: "02",
       title: { 
-        he: "אחוזת יוקרה אדריכלית בחלל כפול ובריכה", 
-        en: "Double-Height Luxury Estate & Pool Residence" 
+        he: "אחוזת יוקרה אדריכלית בחלל כפול ובריכה 3D", 
+        en: "Double-Height Luxury Estate & Pool Residence 3D" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -342,289 +342,11 @@ const portfolioData = {
       ]
     },
     {
-      id: "project-commercial-office",
-      number: "04",
-      title: { 
-        he: "אדריכלות פנים מסחרית וחללי עבודה", 
-        en: "Commercial & Corporate Office Architecture" 
-      },
-      category: "commercial",
-      categories: ["commercial", "interiors"],
-      categoryName: { 
-        he: "מבנים מסחריים וחללי עבודה", 
-        en: "Commercial & Workspaces" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/commercial/commercial-breakroom-table.jpg",
-      tagline: {
-        he: "תכנון חללי משרדים, אזורי התרעננות לעובדים, מטבחונים ארגונומיים ופינות קפה יוקרתיות",
-        en: "Corporate breakroom planning, ergonomic office kitchenettes, and executive coffee lounges"
-      },
-      description: {
-        he: "תכנון אדריכלי ועיצוב פנים לסביבות עבודה מודרניות ומבנים מסחריים. הפרויקט שם דגש על שילוב הרמוני בין פרקטיקה עסקית לתחושת חמימות ונוחות: אזור התרעננות מרכזי (Breakroom) עם שולחן עץ רחב ותקרת תאורה אקוסטית, מטבחון שירות משרדי ארגונומי עם תאי מיקרוגל פתוחים, ועמדות קפה ייצוגיות בחיפוי סרגלי עץ אקוסטיים.",
-        en: "Interior architectural planning for corporate offices and commercial facilities. Focuses on balancing workspace ergonomics with warm hospitality: collaborative employee breakrooms, full dining tables with acoustic ceiling grids, modular office kitchenettes, and executive coffee lounges with acoustic timber slat paneling."
-      },
-      materials: [
-        { he: "שולחן אירוח מסיבי מעץ אלון", en: "Solid Oak Communal Dining Table" },
-        { he: "תקרת תאורה אקוסטית מודולרית", en: "Modular Acoustic Ceiling & LED Grid" },
-        { he: "חיפוי קיר סרגלי עץ אקוסטיים", en: "Acoustic Vertical Wood Slat Paneling" },
-        { he: "נגרות פורמייקה בגימור אפור מט", en: "Matte Gray Commercial-Grade Millwork" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/commercial/commercial-breakroom-table.jpg",
-          title: { he: "חלל אירוח והתרעננות משרדי", en: "Office Breakroom & Communal Table" },
-          caption: { he: "שולחן עץ אלון רחב, כסאות מעוצבים, תקרת לדים ומטבחון מלא", en: "Oak communal table, acoustic drop ceiling, and full office kitchenette" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/commercial/commercial-slat-wall-coffee.jpg",
-          title: { he: "עמדת קפה executive בחיפוי סרגלי עץ", en: "Executive Coffee Lounge & Slat Wall" },
-          caption: { he: "קיר חיפוי סרגלי עץ אקוסטיים, משטח שיש ומקרר מובנה", en: "Acoustic wood slat feature wall with marble counter and bar fridge" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/commercial/commercial-kitchenette-gray.jpg",
-          title: { he: "מטבחון שירות משרדי באפור בהיר", en: "Modular Office Pantry & Kitchenette" },
-          caption: { he: "ארונות שירות עמידים, תאי מיקרוגל פתוחים ומשטח שיש לבן", en: "Durable gray cabinetry with open microwave cubbies and white counter" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/commercial/commercial-executive-coffee.jpg",
-          title: { he: "עמדת אספרסו ומשקאות ייצוגית", en: "Beverage Station & Cherry Millwork" },
-          caption: { he: "נגרות עץ עשירה, משטח גרניט ומכונת קפה לעובדים ואורחים", en: "Rich timber cabinetry with granite top and espresso equipment" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/commercial/commercial-coffee-counter.jpg",
-          title: { he: "משטח עבודה ותחנת מים במטבחון", en: "Pantry Prep Counter & Filtration" },
-          caption: { he: "תכנון ארגונומי של משטח ההכנה, מגירות אחסון ובר מים", en: "Ergonomic prep counter with storage drawers and water filtration" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/commercial/commercial-pantry-angle.jpg",
-          title: { he: "מבט פינתי על נגרות המטבחון", en: "Corner View of Office Kitchenette" },
-          caption: { he: "חלוקה אופטימלית של שטח המטבחון עם ארונות עליונים ותחתונים", en: "Optimized spatial layout with upper and lower cabinetry" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
-      id: "project-kitchen-graphite",
-      number: "05",
-      title: { 
-        he: "עיצוב מטבח יוקרה באבן גרפיט ופליז", 
-        en: "Graphite Stone & Brushed Brass Luxury Kitchen" 
-      },
-      category: "interiors",
-      categories: ["interiors", "renders"],
-      categoryName: { 
-        he: "עיצוב פנים אדריכלי", 
-        en: "Interior Architecture" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/kitchen-graphite/kitchen-graphite-curved-island.jpg",
-      tagline: {
-        he: "אי מעוגל בטקסטורת אבן צפחה, ידיות פליז זהב מוברש ומדפי עץ מרחפים בתאורה שקועה",
-        en: "Curved graphite stone island, brushed brass hardware, and backlit floating oak shelves"
-      },
-      description: {
-        he: "תכנון פנים אדריכלי למטבח יוקרה בעל אופי דרמטי ומודרני. הפרויקט מציג שילוב חומרים נועז: חזיתות בטקסטורת אבן גרפיט כהה, אי מרכזי בעל פינות מעוגלות ארגונומיות, ידיות משיכה מוזהבות בקו אנכי, ארונות ויטרינה שחורים ומדפי עץ אלון פתוחים עם תאורת LED חמה המעניקה עומק ורוגע לחלל.",
-        en: "Bespoke architectural kitchen showcasing bold material harmony: dark textured graphite stone cabinetry, a central island with ergonomic rounded corners, vertical brushed brass pulls, black framed display vitrines, and floating oak shelves with warm recessed LED lighting."
-      },
-      materials: [
-        { he: "חזיתות בטקסטורת אבן גרפיט כהה", en: "Textured Graphite Slate Cabinetry" },
-        { he: "ידיות משיכה מוזהבות מפליז מוברש", en: "Brushed Brass Vertical Pull Hardware" },
-        { he: "משטחי שיש קלקטה לבן בניגודיות", en: "Contrasting White Calacatta Countertops" },
-        { he: "מדפי עץ אלון פתוחים עם תאורת לד", en: "Floating Oak Shelves with Integrated LED" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-curved-island.jpg",
-          title: { he: "אי מרכזי מעוגל בטקסטורת אבן גרפיט", en: "Curved Slate Island & Oak Shelving" },
-          caption: { he: "אי מרכזי עם פינות מעוגלות, כסאות בר ומדפי עץ מוארים", en: "Curved graphite island with barstools and illuminated oak shelves" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-sink-brass.jpg",
-          title: { he: "משטח כיור משיש וברז פליז מוברש", en: "Marble Sink Area & Brass Hardware" },
-          caption: { he: "משטח שיש לבן, ברז פליז זהב מוברש וארונות ויטרינה", en: "White marble prep area, brushed brass faucet, and black vitrines" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-front.jpg",
-          title: { he: "חזית האי המעוגל וחלון עליון", en: "Front Elevation of Curved Island" },
-          caption: { he: "מבט ישיר אל האי המעוגל, כסאות הבר והמפתח המואר", en: "Direct view of curved stone island, bar seating, and clerestory window" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-perspective.jpg",
-          title: { he: "מבט פרספקטיבי מהכיור לחלל", en: "Perspective from Sink to Island" },
-          caption: { he: "קשר עין פתוח בין עמדת השטיפה לאי המרכזי והסלון", en: "Visual continuity from sink work area to island and living room" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
-      id: "project-kitchen-contemporary",
-      number: "06",
-      title: { 
-        he: "עיצוב מטבחי פרימיום ופרטי נגרות", 
-        en: "Contemporary Kitchens & Custom Millwork Suite" 
-      },
-      category: "interiors",
-      categories: ["interiors", "renders"],
-      categoryName: { 
-        he: "עיצוב פנים אדריכלי", 
-        en: "Interior Architecture" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/kitchen-contemporary/kitchen-wine-cellar-island.jpg",
-      tagline: {
-        he: "מטבחי פרימיום מעוצבים: שילוב עץ אגוז ונירוסטה, קירות בטון אדריכלי ונגרות מותאמת אישית",
-        en: "Premium contemporary kitchens: walnut and stainless steel, architectural concrete, and custom joinery"
-      },
-      description: {
-        he: "סדרת תכנונים אדריכליים למטבחי פרימיום, חללי עבודה ופתרונות נגרות מותאמים. הפרויקט מדגים שילוב הרמוני של חומרים איכותיים: אי עבודה מעץ אגוז עם משטח נירוסטה, חלונות פנורמיים המכניסים תאורה טבעית, קירות בטון אדריכלי חשוף וסוויטות שירות פונקציונליות.",
-        en: "Curated architectural kitchen and joinery designs. Showcases a refined synthesis of warm walnut wood island, sleek stainless steel surfaces, panoramic windows bathing the workspace in daylight, exposed concrete, and functional utility integration."
-      },
-      materials: [
-        { he: "אי עבודה מרכזי בעץ אגוז עשיר", en: "Custom Walnut Island & Worktop" },
-        { he: "חזיתות נירוסטה ומשטחי אבן עמידים", en: "Brushed Stainless & Honed Stone Counters" },
-        { he: "קלפות עץ אגוז עם תאורת לד מוטמעת", en: "Walnut Wall Units with Integrated LED" },
-        { he: "קירות בטון אדריכלי חשוף", en: "Exposed Architectural Concrete Surfaces" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-wine-cellar-island.jpg",
-          title: { he: "מעבר ארונות גבוהים ומקרר אינטגרלי", en: "Tall Cabinetry Corridor & Integrated Fridge" },
-          caption: { he: "נגרות לבנה גבוהה בקו אפס עם מקרר שחור ותנור אינטגרליים", en: "Full-height flush white cabinetry with integrated black refrigerator and built-in oven" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-panoramic-taupe.jpg",
-          title: { he: "עמדת כביסה, משטח קיפול וארונות אחסון", en: "Laundry Station, Folding Counter & Storage" },
-          caption: { he: "תכנון חלל שירות פונקציונלי עם מכונת כביסה מתחת למשטח עבודה, חלון מואר וארונות עליונים", en: "Functional utility suite with under-counter washing machine, window and upper storage cabinetry" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-vitrine-display-wall.jpg",
-          title: { he: "משטח עבודה רחב, חלון פנורמי ונגרות אגוז", en: "Expansive Counter, Panoramic Window & Walnut Accents" },
-          caption: { he: "מערך שיש היקפי עם כיור שחור מתחת לחלון נוף, קלפות עץ אגוז בתאורת לד ואי מרכזי", en: "Perimeter stone counters with black sink under panoramic garden window, walnut upper units and island" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-walnut-island.jpg",
-          title: { he: "חלל שירות וכביסה בנגרות לבנה מותאמת", en: "Custom White Utility & Laundry Suite" },
-          caption: { he: "ניצול מקסימלי של חלל שירות עם מכונת כביסה שקועה, ארונות תקרה גבוהים ונישת מקרר", en: "Optimized utility room layout with recessed washing machine, overhead cabinets and fridge alcove" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-island-refrigerator.jpg",
-          title: { he: "אי עץ אגוז וחיפוי נירוסטה מודרני", en: "Walnut Wood Island & Modern Stainless Steel Cabinets" },
-          caption: { he: "שילוב יוקרתי של אי עבודה בעץ אגוז עם כיריים אינדוקציה, חזיתות נירוסטה ונגרות שחורה מוארת", en: "Luxury combination of walnut wood island with induction hob, metallic fronts and backlit upper units" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-concrete-3d.jpg",
-          title: { he: "מטבח כפרי-מודרני עם קיר בטון", en: "Modern Timber Kitchen & Raw Concrete" },
-          caption: { he: "הדמיית מטבח המשלב עץ אלון כהה עם קיר בטון חשוף", en: "Kitchen render pairing dark oak wood with exposed architectural concrete" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-dining-bar.jpg",
-          title: { he: "דלפק ישיבה וגופי תאורה תלויים", en: "Dining Bar & Linear Suspension Light" },
-          caption: { he: "דלפק אכילה מעץ עם כסאות בר וגוף תאורה ליניארי", en: "Wood dining counter with contemporary barstools and linear lighting" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-elevation.jpg",
-          title: { he: "חזית ישרה של משטח העבודה", en: "Straight Elevation of Timber Kitchen" },
-          caption: { he: "מבט ישר אל משטח השיש השחור, חלונות החוץ והתאורה", en: "Direct elevation of black stone counter, windows, and upper cabinets" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
-      id: "project-residential-apartments",
-      number: "07",
-      title: { 
-        he: "תכנון מטבחי דירות וחדרי שירות", 
-        en: "Residential Apartment Kitchens & Utility Suites" 
-      },
-      category: "interiors",
-      categories: ["interiors"],
-      categoryName: { 
-        he: "עיצוב פנים אדריכלי", 
-        en: "Interior Architecture" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/residential-apartments/apartment-kitchen-white-suite.jpg",
-      tagline: {
-        he: "מטבחי פרימיום עם מקררי יין מזוגגים, ויטרינות מוארות וסוויטות שירות וכביסה מותאמות",
-        en: "Premium kitchens with glazed wine cellars, lit vitrines, and custom utility laundry suites"
-      },
-      description: {
-        he: "תכנון אדריכלי ועיצוב פנים יוקרתי לדירות מגורים וסוויטות מודרניות. הפרויקט כולל מטבחי פרימיום עם אי שיש מסיבי ומקרר יין מזוגג מול נוף פתוח, ויטרינות זכוכית מעוצבות, וסוויטות כביסה ושירות מתקדמות בנגרות מותאמת אישית סביב מכשירי החשמל.",
-        en: "Luxury architectural interior planning for modern residential apartments and suites. Features open-plan kitchens with waterfall islands and integrated glazed wine coolers against mountain vistas, lit display vitrines, and bespoke utility laundry rooms built seamlessly around appliances."
-      },
-      materials: [
-        { he: "אי שיש מרכזי עם מקרר יין מזוגג", en: "Marble Waterfall Island with Glazed Wine Cooler" },
-        { he: "ויטרינות זכוכית פינתיות בתאורת לד שקועה", en: "Corner Smoked-Glass Vitrines with Recessed LED" },
-        { he: "ארונות בגימור גרייז' ולכה מט בקו אפס", en: "Flush Matte Greige & Lacquered Cabinetry" },
-        { he: "מערך אחסון מודולרי למכשירי כביסה ומזווה", en: "Modular Laundry & Built-in Appliance Enclosures" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/residential-apartments/apartment-kitchen-white-suite.jpg",
-          title: { he: "אי יוקרתי עם מקרר יין מזוגג ומבט לנוף פתוח", en: "Luxury Island with Glazed Wine Cooler & Open Vista" },
-          caption: { he: "אי מרכזי רחב עם מקרר יין אינטגרלי, כסאות בר מעוצבים, חלון פנורמי להרים ונגרות מושלמת", en: "Spacious waterfall island with integrated glass wine cooler, bar seating and panoramic mountain views" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/utility-pantry-wide.jpg",
-          title: { he: "חלל שירות ומזווה מואר עם משטח עבודה", en: "Spacious Utility Pantry with Wood Counter" },
-          caption: { he: "משטח עבודה רחב מעץ, ארונות עליונים ותחתונים, מקרר כפול וחלון מואר", en: "Generous timber worktop, full cabinetry storage, double fridge and natural daylight" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/apartment-kitchen-compact-a.jpg",
-          title: { he: "חדר כביסה ושירות בארונות גרייז' מעוצבים", en: "Modern Utility & Laundry Room in Taupe Joinery" },
-          caption: { he: "חלל שירות וכביסה מודרני המשלב מכונת כביסה מתחת למשטח שיש, ארונות בגימור גרייז' ונישת מקרר", en: "Modern utility room featuring under-counter washer, taupe cabinetry with black handles, and fridge niche" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/utility-laundry-storage-a.jpg",
-          title: { he: "מטבח יוקרתי עם אי שיש, חלון גינה וויטרינת תצוגה", en: "Luxury Kitchen with Marble Island, Garden Window & Vitrine" },
-          caption: { he: "אי שיש מרכזי עם כסאות בר, חלון רחב מול צמחייה ירוקה, קלפות עץ מוארות וויטרינת זכוכית מעוצבת", en: "Central marble island with barstools, panoramic garden window, illuminated wood units and glass showcase" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/utility-laundry-storage-b.jpg",
-          title: { he: "קיר ארונות מטבח גבוהים, נישת כיור וויטרינת פינה מוארת", en: "Tall Kitchen Cabinetry Wall, Sink Niche & Corner Vitrine" },
-          caption: { he: "נגרות מטבח יוקרתית מקיר לקיר עם מגדל תנורים שחור, תאורת לד שקועה וויטרינת זכוכית פינתית", en: "Floor-to-ceiling kitchen joinery with integrated black ovens, warm recessed LED lighting and corner glass display" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/apartment-kitchen-compact-b.jpg",
-          title: { he: "ארונות אחסון גבוהים, נישת מקרר ומזווה עץ פתוח", en: "Tall Storage Cabinetry, Refrigerator Niche & Oak Pantry Shelves" },
-          caption: { he: "מערך אחסון מודולרי מוקפד עם מקרר שחור, תנור בילט-אין, מדפי עץ פתוחים ומגירות אחסון", en: "Integrated utility storage unit with black refrigerator, built-in oven, open oak shelves and drawers" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/residential-apartments/apartment-kitchen-hall.jpg",
-          title: { he: "מבואת חדר השירות, דלת כניסה וארונות אחסון גבוהים", en: "Utility Suite Entry, Tall Storage & Refrigerator Alcove" },
-          caption: { he: "חיבור נקי בין דלת הכניסה, ארונות אחסון גבוהים עד התקרה ונישת מקרר מעוצבת", en: "Seamless transition from entry door to floor-to-ceiling storage units and recessed refrigerator" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
       id: "project-s23-private-residence",
-      number: "08",
+      number: "04",
       title: {
-        he: "פרויקט S23 – תכנון ועיצוב בית פרטי",
-        en: "Project S23 – Private Residence Architecture & Interior Design"
+        he: "S23",
+        en: "S23"
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -857,6 +579,284 @@ const portfolioData = {
           url: "assets/images/projects/s23/s23-35-plan-entry-library.jpg",
           title: { he: "תכנון ארון מבואת כניסה ותכנון ספרייה", en: "Entry Closet & Library Joinery Plans" },
           caption: { he: "גיליון נגרות מפורט הכולל תוכניות, חתכים ומבטי חזית לארון מבואת הכניסה ולספרייה בקנה מידה 1:25", en: "Detailed 1:25 joinery drawings, sections, and 3D views for the entry foyer closet and built-in library" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-commercial-office",
+      number: "05",
+      title: { 
+        he: "אדריכלות פנים מסחרית וחללי עבודה", 
+        en: "Commercial & Corporate Office Architecture" 
+      },
+      category: "commercial",
+      categories: ["commercial", "interiors"],
+      categoryName: { 
+        he: "מבנים מסחריים וחללי עבודה", 
+        en: "Commercial & Workspaces" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/commercial/commercial-breakroom-table.jpg",
+      tagline: {
+        he: "תכנון חללי משרדים, אזורי התרעננות לעובדים, מטבחונים ארגונומיים ופינות קפה יוקרתיות",
+        en: "Corporate breakroom planning, ergonomic office kitchenettes, and executive coffee lounges"
+      },
+      description: {
+        he: "תכנון אדריכלי ועיצוב פנים לסביבות עבודה מודרניות ומבנים מסחריים. הפרויקט שם דגש על שילוב הרמוני בין פרקטיקה עסקית לתחושת חמימות ונוחות: אזור התרעננות מרכזי (Breakroom) עם שולחן עץ רחב ותקרת תאורה אקוסטית, מטבחון שירות משרדי ארגונומי עם תאי מיקרוגל פתוחים, ועמדות קפה ייצוגיות בחיפוי סרגלי עץ אקוסטיים.",
+        en: "Interior architectural planning for corporate offices and commercial facilities. Focuses on balancing workspace ergonomics with warm hospitality: collaborative employee breakrooms, full dining tables with acoustic ceiling grids, modular office kitchenettes, and executive coffee lounges with acoustic timber slat paneling."
+      },
+      materials: [
+        { he: "שולחן אירוח מסיבי מעץ אלון", en: "Solid Oak Communal Dining Table" },
+        { he: "תקרת תאורה אקוסטית מודולרית", en: "Modular Acoustic Ceiling & LED Grid" },
+        { he: "חיפוי קיר סרגלי עץ אקוסטיים", en: "Acoustic Vertical Wood Slat Paneling" },
+        { he: "נגרות פורמייקה בגימור אפור מט", en: "Matte Gray Commercial-Grade Millwork" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/commercial/commercial-breakroom-table.jpg",
+          title: { he: "חלל אירוח והתרעננות משרדי", en: "Office Breakroom & Communal Table" },
+          caption: { he: "שולחן עץ אלון רחב, כסאות מעוצבים, תקרת לדים ומטבחון מלא", en: "Oak communal table, acoustic drop ceiling, and full office kitchenette" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/commercial/commercial-slat-wall-coffee.jpg",
+          title: { he: "עמדת קפה executive בחיפוי סרגלי עץ", en: "Executive Coffee Lounge & Slat Wall" },
+          caption: { he: "קיר חיפוי סרגלי עץ אקוסטיים, משטח שיש ומקרר מובנה", en: "Acoustic wood slat feature wall with marble counter and bar fridge" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/commercial/commercial-kitchenette-gray.jpg",
+          title: { he: "מטבחון שירות משרדי באפור בהיר", en: "Modular Office Pantry & Kitchenette" },
+          caption: { he: "ארונות שירות עמידים, תאי מיקרוגל פתוחים ומשטח שיש לבן", en: "Durable gray cabinetry with open microwave cubbies and white counter" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/commercial/commercial-executive-coffee.jpg",
+          title: { he: "עמדת אספרסו ומשקאות ייצוגית", en: "Beverage Station & Cherry Millwork" },
+          caption: { he: "נגרות עץ עשירה, משטח גרניט ומכונת קפה לעובדים ואורחים", en: "Rich timber cabinetry with granite top and espresso equipment" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/commercial/commercial-coffee-counter.jpg",
+          title: { he: "משטח עבודה ותחנת מים במטבחון", en: "Pantry Prep Counter & Filtration" },
+          caption: { he: "תכנון ארגונומי של משטח ההכנה, מגירות אחסון ובר מים", en: "Ergonomic prep counter with storage drawers and water filtration" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/commercial/commercial-pantry-angle.jpg",
+          title: { he: "מבט פינתי על נגרות המטבחון", en: "Corner View of Office Kitchenette" },
+          caption: { he: "חלוקה אופטימלית של שטח המטבחון עם ארונות עליונים ותחתונים", en: "Optimized spatial layout with upper and lower cabinetry" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-kitchen-graphite",
+      number: "06",
+      title: { 
+        he: "עיצוב מטבח יוקרה באבן גרפיט ופליז", 
+        en: "Graphite Stone & Brushed Brass Luxury Kitchen" 
+      },
+      category: "interiors",
+      categories: ["interiors", "renders"],
+      categoryName: { 
+        he: "עיצוב פנים אדריכלי", 
+        en: "Interior Architecture" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/kitchen-graphite/kitchen-graphite-curved-island.jpg",
+      tagline: {
+        he: "אי מעוגל בטקסטורת אבן צפחה, ידיות פליז זהב מוברש ומדפי עץ מרחפים בתאורה שקועה",
+        en: "Curved graphite stone island, brushed brass hardware, and backlit floating oak shelves"
+      },
+      description: {
+        he: "תכנון פנים אדריכלי למטבח יוקרה בעל אופי דרמטי ומודרני. הפרויקט מציג שילוב חומרים נועז: חזיתות בטקסטורת אבן גרפיט כהה, אי מרכזי בעל פינות מעוגלות ארגונומיות, ידיות משיכה מוזהבות בקו אנכי, ארונות ויטרינה שחורים ומדפי עץ אלון פתוחים עם תאורת LED חמה המעניקה עומק ורוגע לחלל.",
+        en: "Bespoke architectural kitchen showcasing bold material harmony: dark textured graphite stone cabinetry, a central island with ergonomic rounded corners, vertical brushed brass pulls, black framed display vitrines, and floating oak shelves with warm recessed LED lighting."
+      },
+      materials: [
+        { he: "חזיתות בטקסטורת אבן גרפיט כהה", en: "Textured Graphite Slate Cabinetry" },
+        { he: "ידיות משיכה מוזהבות מפליז מוברש", en: "Brushed Brass Vertical Pull Hardware" },
+        { he: "משטחי שיש קלקטה לבן בניגודיות", en: "Contrasting White Calacatta Countertops" },
+        { he: "מדפי עץ אלון פתוחים עם תאורת לד", en: "Floating Oak Shelves with Integrated LED" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-curved-island.jpg",
+          title: { he: "אי מרכזי מעוגל בטקסטורת אבן גרפיט", en: "Curved Slate Island & Oak Shelving" },
+          caption: { he: "אי מרכזי עם פינות מעוגלות, כסאות בר ומדפי עץ מוארים", en: "Curved graphite island with barstools and illuminated oak shelves" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-sink-brass.jpg",
+          title: { he: "משטח כיור משיש וברז פליז מוברש", en: "Marble Sink Area & Brass Hardware" },
+          caption: { he: "משטח שיש לבן, ברז פליז זהב מוברש וארונות ויטרינה", en: "White marble prep area, brushed brass faucet, and black vitrines" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-front.jpg",
+          title: { he: "חזית האי המעוגל וחלון עליון", en: "Front Elevation of Curved Island" },
+          caption: { he: "מבט ישיר אל האי המעוגל, כסאות הבר והמפתח המואר", en: "Direct view of curved stone island, bar seating, and clerestory window" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/kitchen-graphite/kitchen-graphite-perspective.jpg",
+          title: { he: "מבט פרספקטיבי מהכיור לחלל", en: "Perspective from Sink to Island" },
+          caption: { he: "קשר עין פתוח בין עמדת השטיפה לאי המרכזי והסלון", en: "Visual continuity from sink work area to island and living room" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-kitchen-contemporary",
+      number: "07",
+      title: { 
+        he: "עיצוב מטבחי פרימיום ופרטי נגרות", 
+        en: "Contemporary Kitchens & Custom Millwork Suite" 
+      },
+      category: "interiors",
+      categories: ["interiors", "renders"],
+      categoryName: { 
+        he: "עיצוב פנים אדריכלי", 
+        en: "Interior Architecture" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/kitchen-contemporary/kitchen-wine-cellar-island.jpg",
+      tagline: {
+        he: "מטבחי פרימיום מעוצבים: שילוב עץ אגוז ונירוסטה, קירות בטון אדריכלי ונגרות מותאמת אישית",
+        en: "Premium contemporary kitchens: walnut and stainless steel, architectural concrete, and custom joinery"
+      },
+      description: {
+        he: "סדרת תכנונים אדריכליים למטבחי פרימיום, חללי עבודה ופתרונות נגרות מותאמים. הפרויקט מדגים שילוב הרמוני של חומרים איכותיים: אי עבודה מעץ אגוז עם משטח נירוסטה, חלונות פנורמיים המכניסים תאורה טבעית, קירות בטון אדריכלי חשוף וסוויטות שירות פונקציונליות.",
+        en: "Curated architectural kitchen and joinery designs. Showcases a refined synthesis of warm walnut wood island, sleek stainless steel surfaces, panoramic windows bathing the workspace in daylight, exposed concrete, and functional utility integration."
+      },
+      materials: [
+        { he: "אי עבודה מרכזי בעץ אגוז עשיר", en: "Custom Walnut Island & Worktop" },
+        { he: "חזיתות נירוסטה ומשטחי אבן עמידים", en: "Brushed Stainless & Honed Stone Counters" },
+        { he: "קלפות עץ אגוז עם תאורת לד מוטמעת", en: "Walnut Wall Units with Integrated LED" },
+        { he: "קירות בטון אדריכלי חשוף", en: "Exposed Architectural Concrete Surfaces" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-wine-cellar-island.jpg",
+          title: { he: "מעבר ארונות גבוהים ומקרר אינטגרלי", en: "Tall Cabinetry Corridor & Integrated Fridge" },
+          caption: { he: "נגרות לבנה גבוהה בקו אפס עם מקרר שחור ותנור אינטגרליים", en: "Full-height flush white cabinetry with integrated black refrigerator and built-in oven" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-panoramic-taupe.jpg",
+          title: { he: "עמדת כביסה, משטח קיפול וארונות אחסון", en: "Laundry Station, Folding Counter & Storage" },
+          caption: { he: "תכנון חלל שירות פונקציונלי עם מכונת כביסה מתחת למשטח עבודה, חלון מואר וארונות עליונים", en: "Functional utility suite with under-counter washing machine, window and upper storage cabinetry" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-vitrine-display-wall.jpg",
+          title: { he: "משטח עבודה רחב, חלון פנורמי ונגרות אגוז", en: "Expansive Counter, Panoramic Window & Walnut Accents" },
+          caption: { he: "מערך שיש היקפי עם כיור שחור מתחת לחלון נוף, קלפות עץ אגוז בתאורת לד ואי מרכזי", en: "Perimeter stone counters with black sink under panoramic garden window, walnut upper units and island" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-walnut-island.jpg",
+          title: { he: "חלל שירות וכביסה בנגרות לבנה מותאמת", en: "Custom White Utility & Laundry Suite" },
+          caption: { he: "ניצול מקסימלי של חלל שירות עם מכונת כביסה שקועה, ארונות תקרה גבוהים ונישת מקרר", en: "Optimized utility room layout with recessed washing machine, overhead cabinets and fridge alcove" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-island-refrigerator.jpg",
+          title: { he: "אי עץ אגוז וחיפוי נירוסטה מודרני", en: "Walnut Wood Island & Modern Stainless Steel Cabinets" },
+          caption: { he: "שילוב יוקרתי של אי עבודה בעץ אגוז עם כיריים אינדוקציה, חזיתות נירוסטה ונגרות שחורה מוארת", en: "Luxury combination of walnut wood island with induction hob, metallic fronts and backlit upper units" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-concrete-3d.jpg",
+          title: { he: "מטבח כפרי-מודרני עם קיר בטון", en: "Modern Timber Kitchen & Raw Concrete" },
+          caption: { he: "הדמיית מטבח המשלב עץ אלון כהה עם קיר בטון חשוף", en: "Kitchen render pairing dark oak wood with exposed architectural concrete" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-dining-bar.jpg",
+          title: { he: "דלפק ישיבה וגופי תאורה תלויים", en: "Dining Bar & Linear Suspension Light" },
+          caption: { he: "דלפק אכילה מעץ עם כסאות בר וגוף תאורה ליניארי", en: "Wood dining counter with contemporary barstools and linear lighting" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/kitchen-contemporary/kitchen-timber-elevation.jpg",
+          title: { he: "חזית ישרה של משטח העבודה", en: "Straight Elevation of Timber Kitchen" },
+          caption: { he: "מבט ישר אל משטח השיש השחור, חלונות החוץ והתאורה", en: "Direct elevation of black stone counter, windows, and upper cabinets" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-residential-apartments",
+      number: "08",
+      title: { 
+        he: "תכנון מטבחי דירות וחדרי שירות", 
+        en: "Residential Apartment Kitchens & Utility Suites" 
+      },
+      category: "interiors",
+      categories: ["interiors"],
+      categoryName: { 
+        he: "עיצוב פנים אדריכלי", 
+        en: "Interior Architecture" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/residential-apartments/apartment-kitchen-white-suite.jpg",
+      tagline: {
+        he: "מטבחי פרימיום עם מקררי יין מזוגגים, ויטרינות מוארות וסוויטות שירות וכביסה מותאמות",
+        en: "Premium kitchens with glazed wine cellars, lit vitrines, and custom utility laundry suites"
+      },
+      description: {
+        he: "תכנון אדריכלי ועיצוב פנים יוקרתי לדירות מגורים וסוויטות מודרניות. הפרויקט כולל מטבחי פרימיום עם אי שיש מסיבי ומקרר יין מזוגג מול נוף פתוח, ויטרינות זכוכית מעוצבות, וסוויטות כביסה ושירות מתקדמות בנגרות מותאמת אישית סביב מכשירי החשמל.",
+        en: "Luxury architectural interior planning for modern residential apartments and suites. Features open-plan kitchens with waterfall islands and integrated glazed wine coolers against mountain vistas, lit display vitrines, and bespoke utility laundry rooms built seamlessly around appliances."
+      },
+      materials: [
+        { he: "אי שיש מרכזי עם מקרר יין מזוגג", en: "Marble Waterfall Island with Glazed Wine Cooler" },
+        { he: "ויטרינות זכוכית פינתיות בתאורת לד שקועה", en: "Corner Smoked-Glass Vitrines with Recessed LED" },
+        { he: "ארונות בגימור גרייז' ולכה מט בקו אפס", en: "Flush Matte Greige & Lacquered Cabinetry" },
+        { he: "מערך אחסון מודולרי למכשירי כביסה ומזווה", en: "Modular Laundry & Built-in Appliance Enclosures" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/residential-apartments/apartment-kitchen-white-suite.jpg",
+          title: { he: "אי יוקרתי עם מקרר יין מזוגג ומבט לנוף פתוח", en: "Luxury Island with Glazed Wine Cooler & Open Vista" },
+          caption: { he: "אי מרכזי רחב עם מקרר יין אינטגרלי, כסאות בר מעוצבים, חלון פנורמי להרים ונגרות מושלמת", en: "Spacious waterfall island with integrated glass wine cooler, bar seating and panoramic mountain views" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/utility-pantry-wide.jpg",
+          title: { he: "חלל שירות ומזווה מואר עם משטח עבודה", en: "Spacious Utility Pantry with Wood Counter" },
+          caption: { he: "משטח עבודה רחב מעץ, ארונות עליונים ותחתונים, מקרר כפול וחלון מואר", en: "Generous timber worktop, full cabinetry storage, double fridge and natural daylight" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/apartment-kitchen-compact-a.jpg",
+          title: { he: "חדר כביסה ושירות בארונות גרייז' מעוצבים", en: "Modern Utility & Laundry Room in Taupe Joinery" },
+          caption: { he: "חלל שירות וכביסה מודרני המשלב מכונת כביסה מתחת למשטח שיש, ארונות בגימור גרייז' ונישת מקרר", en: "Modern utility room featuring under-counter washer, taupe cabinetry with black handles, and fridge niche" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/utility-laundry-storage-a.jpg",
+          title: { he: "מטבח יוקרתי עם אי שיש, חלון גינה וויטרינת תצוגה", en: "Luxury Kitchen with Marble Island, Garden Window & Vitrine" },
+          caption: { he: "אי שיש מרכזי עם כסאות בר, חלון רחב מול צמחייה ירוקה, קלפות עץ מוארות וויטרינת זכוכית מעוצבת", en: "Central marble island with barstools, panoramic garden window, illuminated wood units and glass showcase" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/utility-laundry-storage-b.jpg",
+          title: { he: "קיר ארונות מטבח גבוהים, נישת כיור וויטרינת פינה מוארת", en: "Tall Kitchen Cabinetry Wall, Sink Niche & Corner Vitrine" },
+          caption: { he: "נגרות מטבח יוקרתית מקיר לקיר עם מגדל תנורים שחור, תאורת לד שקועה וויטרינת זכוכית פינתית", en: "Floor-to-ceiling kitchen joinery with integrated black ovens, warm recessed LED lighting and corner glass display" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/apartment-kitchen-compact-b.jpg",
+          title: { he: "ארונות אחסון גבוהים, נישת מקרר ומזווה עץ פתוח", en: "Tall Storage Cabinetry, Refrigerator Niche & Oak Pantry Shelves" },
+          caption: { he: "מערך אחסון מודולרי מוקפד עם מקרר שחור, תנור בילט-אין, מדפי עץ פתוחים ומגירות אחסון", en: "Integrated utility storage unit with black refrigerator, built-in oven, open oak shelves and drawers" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/residential-apartments/apartment-kitchen-hall.jpg",
+          title: { he: "מבואת חדר השירות, דלת כניסה וארונות אחסון גבוהים", en: "Utility Suite Entry, Tall Storage & Refrigerator Alcove" },
+          caption: { he: "חיבור נקי בין דלת הכניסה, ארונות אחסון גבוהים עד התקרה ונישת מקרר מעוצבת", en: "Seamless transition from entry door to floor-to-ceiling storage units and recessed refrigerator" },
           aspect: "compact"
         }
       ]

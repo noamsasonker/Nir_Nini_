@@ -2201,8 +2201,8 @@ html[dir="ltr"] .faq-trigger {
    ========================================================================== */
 .projects-grid.homepage-projects-preview {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2.25rem 1.75rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem 1.5rem;
   align-items: stretch;
 }
 
@@ -2213,10 +2213,10 @@ html[dir="ltr"] .faq-trigger {
 }
 
 .homepage-projects-preview .featured-preview-card .project-media {
-  height: 320px;
+  height: 300px;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
   .projects-grid.homepage-projects-preview {
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem 1.5rem;
