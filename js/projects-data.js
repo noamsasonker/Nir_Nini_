@@ -45,8 +45,8 @@ const portfolioData = {
       id: "project-modern-villa",
       number: "01",
       title: { 
-        he: "וילת מגורים מודרנית ופיתוח שטח 3D", 
-        en: "Modern Private Villa & Landscape 3D" 
+        he: "D20", 
+        en: "D20" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -131,8 +131,8 @@ const portfolioData = {
       id: "project-luxury-estate",
       number: "02",
       title: { 
-        he: "אחוזת יוקרה אדריכלית בחלל כפול ובריכה 3D", 
-        en: "Double-Height Luxury Estate & Pool Residence 3D" 
+        he: "Z10", 
+        en: "Z10" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
