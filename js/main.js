@@ -10,7 +10,7 @@ const translations = {
     navProjects: "פרויקטים",
     navServices: "שירותי תכנון",
     navPhilosophy: "עקרונות התכנון",
-    navFaq: "שאלות נפוצות",
+    navFaq: "שאלות ותשובות",
     navContact: "יצירת קשר",
     btnCall: "050-729-9992",
     btnInquire: "שיחת ייעוץ",
@@ -58,9 +58,9 @@ const translations = {
     phil3Num: "עקרון 03",
     phil3Title: "ליווי אישי ומחויבות לתוצאה",
     phil3Desc: "בניית בית היא אחד הפרויקטים המשמעותיים ביותר בחיים. ניר ניני מלווה באופן אישי וישיר בכל צומת החלטה, מהסקיצה ועד לסיום הבנייה.",
-    contactTitle: "בואו נתכנן את הבית שלכם",
-    contactSubtitle: "מתכננים לבנות וילה או בית פרטי? מעוניינים לבחון את זכויות הבנייה במגרש שלכם? השאירו פרטים לשיחת ייעוץ מקצועית עם ניר ניני, הנדסאי אדריכלות.",
-    phoneDirectLabel: "טלפון ישיר לסטודיו",
+    contactTitle: "בואו נשוחח על הפרויקט שלכם",
+    contactSubtitle: "מתכננים לבנות וילה או בית פרטי? מעוניינים לבחון את זכויות הבנייה במגרש שלכם? צרו קשר ישיר לשיחת ייעוץ מקצועית עם ניר ניני, הנדסאי אדריכלות.",
+    phoneDirectLabel: "טלפון ישיר לתכנון ובירורים",
     waChatTitle: "צ'אט ישיר בוואטסאפ",
     waChatSub: "מענה מהיר לשאלות ראשוניות ותיאום פגישה",
     btnSendMsg: "שליחת הודעה",
@@ -76,25 +76,23 @@ const translations = {
     formNamePlaceholder: "הזינו שם מלא",
     formPhone: "מספר טלפון",
     formPhonePlaceholder: "05X-XXXXXXX",
-    formEmail: "כתובת אימייל",
-    formEmailPlaceholder: "name@domain.com",
     formType: "סוג הפרויקט המבוקש",
     optVilla: "תכנון וילה / בית פרטי צמוד קרקע והוצאת היתר בניה ורישוי מול הוועדה",
     optExtension: "שיפוץ מקיף והרחבת מבנה קיים",
     optInteriors: "עיצוב פנים במבנה קיים",
-    formMsgLabel: "פרטים אודות הפרויקט או המגרש",
-    formMsg: "ספרו בקצרה על הפרויקט, מיקום המגרש או הצרכים שלכם...",
+    formMsgLabel: "פרטים נוספים אודות הפרויקט (אופציונלי)",
+    formMsg: "ספרו בקצרה על הפרויקט או המגרש שלכם...",
     legalConsentText: "קראתי ואני מסכים/ה לתנאי השימוש ומדיניות ההחזרים ולמדיניות הפרטיות והעוגיות של הסטודיו.",
     formSubmit: "שליחת פנייה לניר ניני",
     toastSuccess: "תודה! פנייתכם מועברת לוואטסאפ של ניר ניני. נחזור אליכם בהקדם.",
     toastPhoneError: "נא להזין מספר טלפון תקין (9-10 ספרות).",
     galleryTitle: "גלריית הפרויקטים המלאה",
     gallerySubtitle: "תיק עבודות אדריכלי מקיף: וילות יוקרה צמודות קרקע, הדמיות תלת-ממד פוטוריאליסטיות, אדריכלות פנים מסחרית, מטבחי פרימיום ופרטי נגרות מותאמים אישית – תכנון ניר ניני, הנדסאי אדריכלות",
-    filterAll: "כל הפרויקטים (59)",
-    filterVillas: "וילות ובתים פרטיים (34)",
-    filterInteriors: "עיצוב פנים אדריכלי (49)",
+    filterAll: "כל הפרויקטים (94)",
+    filterVillas: "וילות ובתים פרטיים (69)",
+    filterInteriors: "עיצוב פנים אדריכלי (84)",
     filterCommercial: "מבנים מסחריים וחללי עבודה (6)",
-    filterRenders: "הדמיות 3D וסיור וירטואלי (46)",
+    filterRenders: "הדמיות 3D וסיור וירטואלי (81)",
     footerColQuick: "ניווט מהיר",
     footerColSpecialties: "שירותים מרכזיים",
     footerSpec1: "תכנון וילות ובתים פרטיים",
@@ -125,10 +123,7 @@ const translations = {
     modalSpecArchitectVal: "ניר ניני – הנדסאי אדריכלות",
     modalPrev: "→ המבט הקודם",
     modalNext: "המבט הבא ←",
-    modalViewFullGallery: "מעבר לפרויקט בגלריה המלאה",
-    faqArchitectTag: "מענה אישי ומקצועי",
-    faqArchitectName: "ניר ניני",
-    faqArchitectTitle: "הנדסאי אדריכלות | תכנון וילות, היתרים והדמיות 3D"
+    modalViewFullGallery: "מעבר לפרויקט בגלריה המלאה"
   },
   en: {
     navHome: "Home",
@@ -183,9 +178,9 @@ const translations = {
     phil3Num: "Principle 03",
     phil3Title: "Personal Guidance & Commitment",
     phil3Desc: "Building a home is one of life's most meaningful journeys. Nir Nini guides you personally through every milestone from sketch to turnkey completion.",
-    contactTitle: "Let's Design Your Dream Home",
-    contactSubtitle: "Planning to build a private villa or home? Want to verify zoning rights on your plot? Leave your details for a professional consultation with Nir Nini, Architectural Engineer.",
-    phoneDirectLabel: "Direct Studio Line",
+    contactTitle: "Let's Discuss Your Project",
+    contactSubtitle: "Planning to build a private villa or home? Want to verify zoning rights on your plot? Reach out directly for a professional consultation with Nir Nini.",
+    phoneDirectLabel: "Direct Line for Inquiries",
     waChatTitle: "Direct WhatsApp Chat",
     waChatSub: "Quick response for inquiries and consultations",
     btnSendMsg: "Send Message",
@@ -201,25 +196,23 @@ const translations = {
     formNamePlaceholder: "Enter full name",
     formPhone: "Phone Number",
     formPhonePlaceholder: "05X-XXXXXXX",
-    formEmail: "Email Address",
-    formEmailPlaceholder: "name@domain.com",
     formType: "Project Typology",
     optVilla: "New Private Villa Planning & Municipal Permit Licensing",
     optExtension: "Major Home Renovation & Structural Extension",
     optInteriors: "Interior Architecture & Space Remodeling",
-    formMsgLabel: "Project or Site Details",
-    formMsg: "Tell us briefly about your project, plot location, or needs...",
+    formMsgLabel: "Additional Details (Optional)",
+    formMsg: "Tell us about your project vision...",
     legalConsentText: "I have read and agree to the Terms of Service, Refund Policy, and Privacy & Cookie Policy.",
     formSubmit: "Send Studio Inquiry",
     toastSuccess: "Thank you! Your inquiry is being forwarded to Nir Nini's WhatsApp.",
     toastPhoneError: "Please enter a valid phone number (9-10 digits).",
     galleryTitle: "Complete Project Gallery",
     gallerySubtitle: "Comprehensive architectural portfolio: private luxury villas, photorealistic 3D visualization, commercial interiors, bespoke kitchens, and custom millwork",
-    filterAll: "All Projects (59)",
-    filterVillas: "Villas & Private Homes (34)",
-    filterInteriors: "Interior Architecture (49)",
+    filterAll: "All Projects (94)",
+    filterVillas: "Villas & Private Homes (69)",
+    filterInteriors: "Interior Architecture (84)",
     filterCommercial: "Commercial & Workspaces (6)",
-    filterRenders: "3D Visualization (46)",
+    filterRenders: "3D Visualization (81)",
     footerColQuick: "Quick Links",
     footerColSpecialties: "Core Services",
     footerSpec1: "Luxury Villas & Homes",
@@ -250,10 +243,7 @@ const translations = {
     modalSpecArchitectVal: "Nir Nini – Architectural Engineer",
     modalPrev: "→ Previous View",
     modalNext: "Next View ←",
-    modalViewFullGallery: "View Project in Full Gallery",
-    faqArchitectTag: "Direct Professional Guidance",
-    faqArchitectName: "Nir Nini",
-    faqArchitectTitle: "Architectural Engineer | Luxury Villas, Permits & 3D Visualization"
+    modalViewFullGallery: "View Project in Full Gallery"
   }
 };
 
@@ -276,7 +266,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAccordion();
   initCinematicServicesProcess();
   initAccessibilityWidget();
-  initProjectUrlParam();
 });
 
 /**
@@ -576,7 +565,6 @@ function initContactForm() {
     const formData = new FormData(form);
     const name = (formData.get('name') || '').trim();
     const phone = (formData.get('phone') || '').trim();
-    const email = (formData.get('email') || '').trim();
     const projectType = formData.get('projectType') || 'תכנון וילה / בית פרטי צמוד קרקע והוצאת היתר בניה ורישוי מול הוועדה';
     const notes = (formData.get('notes') || '').trim();
 
@@ -603,92 +591,15 @@ function initContactForm() {
     }
 
     // Direct WhatsApp message integration
-    const message = `שלום ניר,\nשמי: ${name}\nטלפון: ${phone}${email ? `\nאימייל: ${email}` : ''}\nסוג פרויקט: ${projectType}${notes ? `\nפרטים: ${notes}` : ''}`;
+    const message = `שלום ניר,\nשמי: ${name}\nטלפון: ${phone}\nסוג פרויקט: ${projectType}${notes ? `\nפרטים: ${notes}` : ''}`;
     const whatsappUrl = `https://wa.me/972507299992?text=${encodeURIComponent(message)}`;
 
-    // Open WhatsApp in new tab securely
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    // Open WhatsApp in new tab
+    window.open(whatsappUrl, '_blank');
 
     showToast(translations[activeLang]?.toastSuccess || translations.he.toastSuccess);
     form.reset();
-
-    const badge = document.getElementById('form-project-badge');
-    if (badge) badge.remove();
   });
-}
-
-/**
- * Handle Project Inquiry prefill and smooth scroll to contact form (DOM XSS Hardened)
- */
-function prefillProjectInquiry(projectParam) {
-  if (!projectParam || typeof projectParam !== 'string') return;
-
-  // Strict sanitization: trim, limit length to 100 chars, strip potential HTML tags / control characters
-  const cleanProject = projectParam
-    .replace(/[<>'"`;]/g, '')
-    .trim()
-    .slice(0, 100);
-
-  if (!cleanProject) return;
-
-  const notesField = document.getElementById('form-notes-field');
-  const inquiryForm = document.getElementById('inquiry-form');
-  const contactSection = document.getElementById('contact');
-
-  if (notesField) {
-    const isEn = (document.documentElement.lang || activeLang) === 'en';
-    notesField.value = isEn ? `Inquiry regarding: ${cleanProject}` : `התעניינות לגבי פרויקט: ${cleanProject}`;
-  }
-
-  if (inquiryForm) {
-    let badge = document.getElementById('form-project-badge');
-    const isEn = (document.documentElement.lang || activeLang) === 'en';
-    if (!badge) {
-      badge = document.createElement('div');
-      badge.id = 'form-project-badge';
-      badge.className = 'form-project-badge';
-      inquiryForm.prepend(badge);
-    }
-    // Safely construct HTML template without interpolating untrusted input into innerHTML
-    badge.innerHTML = `
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-      </svg>
-      <span>${isEn ? 'Inquiring regarding project:' : 'פנייה לגבי פרויקט:'} <strong class="badge-project-name"></strong></span>
-      <button type="button" class="btn-clear-project-badge" aria-label="הסר סימון פרויקט">&times;</button>
-    `;
-
-    // Strictly assign text content to prevent DOM XSS
-    const strongEl = badge.querySelector('.badge-project-name');
-    if (strongEl) {
-      strongEl.textContent = cleanProject;
-    }
-
-    badge.querySelector('.btn-clear-project-badge')?.addEventListener('click', () => {
-      badge.remove();
-      if (notesField && notesField.value.includes(cleanProject)) {
-        notesField.value = '';
-      }
-    });
-  }
-
-  if (contactSection) {
-    setTimeout(() => {
-      contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 200);
-  }
-}
-window.prefillProjectInquiry = prefillProjectInquiry;
-
-/**
- * Handle URL Parameter ?project=... to auto-prefill and scroll to contact form
- */
-function initProjectUrlParam() {
-  const urlParams = new URLSearchParams(window.location.search);
-  const projectParam = urlParams.get('project');
-  if (projectParam) {
-    prefillProjectInquiry(projectParam);
-  }
 }
 
 /**
@@ -723,7 +634,7 @@ function showToast(message) {
   * Subtle Scroll Reveal Observer
   */
 function initScrollReveal() {
-  const elements = document.querySelectorAll('.reveal-on-scroll:not(.is-revealed)');
+  const elements = document.querySelectorAll('.reveal-on-scroll');
   if (!elements || elements.length === 0) return;
 
   if (!('IntersectionObserver' in window)) {
@@ -733,24 +644,17 @@ function initScrollReveal() {
 
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
-      if (entry.isIntersecting || entry.intersectionRatio > 0) {
+      if (entry.isIntersecting) {
         entry.target.classList.add('is-revealed');
         obs.unobserve(entry.target);
       }
     });
   }, {
-    rootMargin: '100px 0px 50px 0px',
+    rootMargin: '0px 0px -20px 0px',
     threshold: 0.01
   });
 
-  elements.forEach(el => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight + 100 && rect.bottom > -100) {
-      el.classList.add('is-revealed');
-    } else {
-      observer.observe(el);
-    }
-  });
+  elements.forEach(el => observer.observe(el));
 }
 
 // Make initScrollReveal globally accessible
@@ -818,13 +722,9 @@ function initCookieConsent() {
  * Floating Accessibility Toolbar & Widget (UserWay integration & built-in fallback)
  */
 function initAccessibilityWidget() {
-  // Check if UserWay Account ID is configured and valid
-  const userwayId = window.USERWAY_ACCOUNT_ID || localStorage.getItem('userway_account_id');
-  if (userwayId && userwayId !== 'YOUR_ACCOUNT_ID' && /^[a-zA-Z0-9_\-]{3,32}$/.test(userwayId)) {
-    const s = document.createElement('script');
-    s.setAttribute('data-account', userwayId);
-    s.setAttribute('src', 'https://cdn.userway.org/widget.js');
-    document.body.appendChild(s);
+  // UserWay official widget is embedded via script tag
+  window.USERWAY_ACCOUNT_ID = 'WUNllwvLbW';
+  if (document.querySelector('script[src*="userway.org"]') || window.UserWay || window.USERWAY_ACCOUNT_ID) {
     return;
   }
 
@@ -838,23 +738,7 @@ function initAccessibilityWidget() {
 
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) {
-      const parsed = JSON.parse(saved);
-      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
-        if (['normal', 'large', 'xlarge'].includes(parsed.textSize)) {
-          settings.textSize = parsed.textSize;
-        }
-        if (typeof parsed.highContrast === 'boolean') {
-          settings.highContrast = parsed.highContrast;
-        }
-        if (typeof parsed.readableFont === 'boolean') {
-          settings.readableFont = parsed.readableFont;
-        }
-        if (typeof parsed.highlightLinks === 'boolean') {
-          settings.highlightLinks = parsed.highlightLinks;
-        }
-      }
-    }
+    if (saved) settings = { ...settings, ...JSON.parse(saved) };
   } catch (e) {}
 
   const applySettings = () => {

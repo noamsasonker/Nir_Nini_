@@ -33,11 +33,11 @@ const portfolioData = {
   },
 
   categories: [
-    { id: "all", label: { he: "כל הפרויקטים (59 מבטים)", en: "All Projects (59 Views)" } },
-    { id: "villas", label: { he: "וילות ובתים פרטיים (34)", en: "Villas & Private Homes (34)" } },
-    { id: "interiors", label: { he: "עיצוב פנים אדריכלי (49)", en: "Interior Architecture (49)" } },
+    { id: "all", label: { he: "כל הפרויקטים (94 מבטים)", en: "All Projects (94 Views)" } },
+    { id: "villas", label: { he: "וילות ובתים פרטיים (69)", en: "Villas & Private Homes (69)" } },
+    { id: "interiors", label: { he: "עיצוב פנים אדריכלי (84)", en: "Interior Architecture (84)" } },
     { id: "commercial", label: { he: "מבנים מסחריים וחללי עבודה (6)", en: "Commercial & Workspaces (6)" } },
-    { id: "renders", label: { he: "הדמיות תלת-ממד 3D (46)", en: "3D Visualization (46)" } }
+    { id: "renders", label: { he: "הדמיות תלת-ממד 3D (81)", en: "3D Visualization (81)" } }
   ],
 
   projects: [
@@ -45,8 +45,8 @@ const portfolioData = {
       id: "project-modern-villa",
       number: "01",
       title: { 
-        he: "D20", 
-        en: "D20" 
+        he: "וילת מגורים מודרנית ופיתוח שטח", 
+        en: "Modern Private Villa & Landscape" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -57,12 +57,12 @@ const portfolioData = {
       year: "2026",
       heroImage: "assets/images/projects/villa-exterior.jpg",
       tagline: {
-        he: "בית קרקע 220 מ״ר עם 5 חדרי שינה",
-        en: "220 sqm ground-level home with 5 bedrooms"
+        he: "קומפוזיציה גיאומטרית עכשווית המשלבת קורות פלדה, חיפוי אבן טבעית ופרגולת עץ לחצר",
+        en: "Cantilevered steel framing, natural stone textures, and integrated shaded patio"
       },
       description: {
-        he: "תכנון בית קרקע מודרני בשטח של 220 מ״ר עם 5 חדרי שינה. תכנון מרווח ופרקטי הכולל חצר אירוח עם דק עץ, חיפוי אבן טבעית וסלון פתוח ומואר.",
-        en: "Modern ground-level home planning: 220 sqm with 5 bedrooms, spacious living areas, natural stone accents, and outdoor entertaining deck."
+        he: "תכנון אדריכלי מקיף לוילה צמודת קרקע בשתי קומות. הפרויקט כולל חזית גיאומטרית נקייה, קורת פלדה מסיבית מרחפת המצלה על רחבת הכניסה, חיפוי אבן טבעית מוקפד, בריכת שחייה פרטית, חצר אירוח עם דק עץ וסלון רחב ידיים עם מדרגות מרחפות ואדנית צמחייה פנימית.",
+        en: "Comprehensive architectural design for a two-story private villa, featuring crisp geometric massing, dramatic cantilevered steel canopy, chiseled natural stone accents, private pool, outdoor entertainment deck, and luminous open-plan living with floating stairs."
       },
       materials: [
         { he: "חיפוי אבן טבעית מסותתת לקירות חוץ", en: "Chiseled Natural Stone Cladding" },
@@ -131,8 +131,8 @@ const portfolioData = {
       id: "project-luxury-estate",
       number: "02",
       title: { 
-        he: "Z10", 
-        en: "Z10" 
+        he: "אחוזת יוקרה אדריכלית בחלל כפול ובריכה", 
+        en: "Double-Height Luxury Estate & Pool Residence" 
       },
       category: "villas",
       categories: ["villas", "interiors", "renders"],
@@ -143,12 +143,12 @@ const portfolioData = {
       year: "2026",
       heroImage: "assets/images/projects/estate/estate-facade-main.jpg",
       tagline: {
-        he: "וילה 550 מ״ר עם חללים כפולים הכוללת בריכת שחיה ובר חוץ",
-        en: "550 sqm luxury villa with double-height spaces, swimming pool and outdoor bar"
+        he: "חזית מונומנטלית בגובה כפול, קירות מסך מזוגגים, סלון רחב עם פסנתר כנף ורחבת בריכה",
+        en: "Monumental double-height glass curtain wall, grand piano salon, and private pool deck"
       },
       description: {
-        he: "תכנון וילה יוקרתית בשטח של 550 מ״ר עם חללים כפולים, הכוללת בריכת שחייה, בר חוץ מרווח לאירוח, קירות זכוכית גבוהים וסלון אירוח רחב ידיים.",
-        en: "550 sqm luxury villa design featuring dramatic double-height spaces, private swimming pool, outdoor bar pavilion, expansive glass walls, and spacious living salon."
+        he: "תכנון אדריכלי ברמה בינלאומית לאחוזת יוקרה מודרנית. המבנה מתאפיין בחלל כפול מונומנטלי עם קירות מסך מזוגגים בגובה שני מפלסים, חיפוי אבן טבעית מסותתת, סלון אירוח רחב ידיים עם פסנתר כנף, גרם מדרגות עץ מרחפות מעל גינה פנימית, בריכת שחייה מרהיבה עם רחבות שיזוף ומטבח חוץ ואירוח ייעודי.",
+        en: "World-class architectural planning for a modern luxury estate. Features a monumental double-height curtain wall spanning two full levels, rough chiseled limestone facades, a grand salon with acoustic grand piano, floating wooden stairs over an indoor garden, and an expansive pool terrace with outdoor culinary pavilion."
       },
       materials: [
         { he: "קירות מסך מזוגגים בגובה כפול", en: "Two-Story Architectural Curtain Wall" },
@@ -319,12 +319,12 @@ const portfolioData = {
       year: "2026",
       heroImage: "assets/images/projects/b10-facade.jpg",
       tagline: {
-        he: "בית קרקע 210 מ״ר 4 חדרי שינה כולל גראז׳ ובריכה פרטית",
-        en: "210 sqm ground-level home, 4 bedrooms with garage and private pool"
+        he: "תכנון וילה מודרנית צמודת קרקע, קורות הצללה, פרגולה עילית ובריכת שחייה פרטית",
+        en: "Modern single-story villa architecture with integrated pergola and private pool"
       },
       description: {
-        he: "תכנון בית קרקע מודרני בשטח של 210 מ״ר עם 4 חדרי שינה, גראז' סגור ובריכת שחייה פרטית. תכנון מואר ופרקטי עם קורות הצללה, חיפוי אבן טבעית וחצר מטופחת.",
-        en: "Modern 210 sqm ground-level residence: 4 bedrooms, garage, and private swimming pool. Sunlit open layout with architectural louvers and natural stone facade."
+        he: "תכנון אדריכלי והדמיית תלת-ממד מתקדמת לוילת יוקרה צמודת קרקע – דגם B10. התכנון מתאפיין בשפה אדריכלית עכשווית, קורות הצללה עליונות מבטון, חיפוי אבן טבעית חמה בחזית, דלת כניסה מרשימה מעץ, ויטרינות זכוכית רחבות ורחבת בריכת שחייה פרטית מוקפת פיתוח שטח וגידור עץ מודרני.",
+        en: "Architectural design and advanced 3D visualization for luxury private residence B10. Featuring clean modern geometry, overhead concrete pergola louvers, warm natural stone facade accents, bespoke timber entrance door, expansive glass apertures, and a private swimming pool with integrated landscape fencing."
       },
       materials: [
         { he: "קורות הצללה ופרגולה עליונה מבטון אדריכלי", en: "Architectural Concrete Pergola Louvers" },
@@ -615,6 +615,248 @@ const portfolioData = {
           url: "assets/images/projects/residential-apartments/apartment-kitchen-hall.jpg",
           title: { he: "מבואת חדר השירות, דלת כניסה וארונות אחסון גבוהים", en: "Utility Suite Entry, Tall Storage & Refrigerator Alcove" },
           caption: { he: "חיבור נקי בין דלת הכניסה, ארונות אחסון גבוהים עד התקרה ונישת מקרר מעוצבת", en: "Seamless transition from entry door to floor-to-ceiling storage units and recessed refrigerator" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-s23-private-residence",
+      number: "08",
+      title: {
+        he: "פרויקט S23 – תכנון ועיצוב בית פרטי",
+        en: "Project S23 – Private Residence Architecture & Interior Design"
+      },
+      category: "villas",
+      categories: ["villas", "interiors", "renders"],
+      categoryName: {
+        he: "וילות ובתים פרטיים",
+        en: "Private Villas & Homes"
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/s23/s23-01.webp",
+      tagline: {
+        he: "תכנון אדריכלי ועיצוב פנים מלא לבית פרטי: חזית קורטן מעוגלת, חצר בריכה ומטבח חוץ, נגרות פנים מותאמת ותוכניות ביצוע",
+        en: "Complete architectural & interior design for a private residence: curved corten facade, pool & outdoor kitchen, custom joinery, and detailed execution plans"
+      },
+      description: {
+        he: "פרויקט S23 מציג תכנון אדריכלי ועיצוב פנים כולל לבית פרטי חד-קומתי רחב ידיים. המסע האדריכלי מתחיל ממבט הרחוב והחזית הקדמית עם אלמנט קורטן מעוגל ושער כניסה נקי, ממשיך אל החצר האחורית הכוללת בריכת שחייה עם מיטות שיזוף במים, מקלחת חוץ מחופת טרוורטין ומטבח חוץ תחת פרגולת עץ, עובר אל חללי הפנים – מבואת הכניסה, ארון היינות, המטבח, פינת האוכל, הסלון ופינת הספרייה – ומסתיים בתוכניות האדריכליות המפורטות לקומת הקרקע, החזיתות, החתכים ופריטי הנגרות.",
+        en: "Project S23 presents comprehensive architectural planning and interior design for a spacious single-story private home. The visual sequence progresses from distant street perspectives to the curved corten-steel front entry, into the backyard with a pool, in-water loungers, travertine outdoor shower and covered outdoor bar, through the interior foyer, custom wine cabinet, kitchen, dining area, living salon and library lounge, concluding with full architectural and joinery working drawings."
+      },
+      materials: [
+        { he: "חיפוי פלדת קורטן מעוגלת ועמודי אבן כהה בחזית", en: "Curved Corten Steel & Dark Stone Front Pillars" },
+        { he: "בריכת שחייה עם ספא מוגבה, אבן טרוורטין ופרגולת עץ", en: "Pool with Raised Spa, Travertine Deck & Timber Pergola" },
+        { he: "נגרות אגוז מותאמת אישית, אי שיש יוקרתי וארון יינות", en: "Bespoke Walnut Joinery, Marble Island & Wine Display" },
+        { he: "תוכניות אדריכלות, חזיתות, חתכים ופריסות נגרות 1:25", en: "Architectural Plans, Elevations & 1:25 Joinery Drawings" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/s23/s23-01.webp",
+          title: { he: "מבט רחוק מהרחוב – חזית קדמית", en: "Distant Street View – Front Facade" },
+          caption: { he: "מבט כללי מהרחוב אל גדר הכניסה, שער החזית וגגון הקורטן המעוגל", en: "Wide street perspective of the perimeter wall, front gate, and curved corten roofline" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/s23/s23-02.webp",
+          title: { he: "חזית הרחוב ושער הכניסה", en: "Street Elevation & Entry Gate" },
+          caption: { he: "מבט קרוב יותר אל שער הכניסה הראשי, עמודי האבן והמדרכה", en: "Closer street-level view of the entrance gate, dark stone pillars, and sidewalk" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/s23/s23-03.webp",
+          title: { he: "רחבת הכניסה ודלת הקורטן", en: "Entry Courtyard & Corten Pivot Door" },
+          caption: { he: "חזית הכניסה הראשית עם דלת קורטן גבוהה, קירוי מעוגל ומדרגות גישה", en: "Front courtyard featuring a tall corten pivot door, curved overhang, and stepped path" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/s23/s23-04.webp",
+          title: { he: "חניה וחזית הכניסה הקדמית", en: "Driveway & Front Entrance Court" },
+          caption: { he: "מבט קרוב בחזית הקדמית של הבית, רחבת החניה והחיבור אל מבואת הכניסה", en: "Close front facade perspective showing the paved driveway, cars, and entry steps" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-05.webp",
+          title: { he: "חצר אחורית ובריכת השחייה", en: "Backyard & Swimming Pool" },
+          caption: { he: "מבט מהבריכה והאדנית המוגבהת אל חזית הבית האחורית והפרגולה", en: "Poolside view looking toward the rear glass facade, wood-slat pergola, and outdoor dining" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-06.webp",
+          title: { he: "בריכת השחייה ומיטות השיזוף", en: "Pool Tanning Ledge & Loungers" },
+          caption: { he: "מבט נמוך מעל מיטות השיזוף במים אל החזית הלבנה והדשא", en: "Low-angle view across the pool loungers toward the white rear facade and central glass link" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-07.webp",
+          title: { he: "גינה אחורית ושביל אבני מדרך", en: "Rear Garden & Stepping Stone Path" },
+          caption: { he: "מבט משפת הבריכה אל אבני המדרך במדשאה ואגפי הבית", en: "View across the lawn stepping stones toward the two residential wings and glass corridor" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-08.webp",
+          title: { he: "בריכה, פינת אוכל חוץ ומטבח חוץ", en: "Pool, Shaded Dining & Outdoor Kitchen" },
+          caption: { he: "מבט רוחבי מהבריכה אל פינת האוכל המוצלת, העץ המרכזי ומטבח החוץ", en: "Cross-view from the pool and spa toward the shaded dining area, tree, and outdoor bar" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-09.webp",
+          title: { he: "מבט לאורך הבריכה וצמחיית החוץ", en: "Lengthwise Pool & Palm Landscaping" },
+          caption: { he: "מבט לאורך בריכת השחייה המוקפת דקלים, מדשאה ומיטות שיזוף", en: "Lengthwise pool perspective bordered by palms, lush greenery, and deck loungers" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-10.webp",
+          title: { he: "רחבת הבריכה מתחת לפרגולה", en: "Pool Deck from Covered Patio" },
+          caption: { he: "מבט מתחת לפרגולת הבית אל רחבת הטרוורטין, הבריכה והדקלים", en: "View from the covered patio across the travertine deck toward the pool and palms" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-11.webp",
+          title: { he: "מקלחת חוץ מאבן טרוורטין", en: "Curved Travertine Outdoor Shower" },
+          caption: { he: "מקלחת חוץ מעוגלת מחופת טרוורטין בהיר עם ראש גשם מוזהב", en: "Curved light-travertine outdoor shower enclosure with gold rainfall fixture" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-12.webp",
+          title: { he: "מטבח חוץ ובר אירוח מקורה", en: "Covered Outdoor Kitchen & Bar" },
+          caption: { he: "חזית מטבח החוץ והבר תחת פרגולת עץ עם תאורה ליניארית שקועה", en: "Front view of the travertine outdoor bar island, stools, grill, and lit slat pergola" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-13.webp",
+          title: { he: "זווית צד של מטבח החוץ והחצר", en: "Outdoor Kitchen Side Perspective" },
+          caption: { he: "משטח עבודה ארוך מאבן טרוורטין, גריל מובנה ומבט אל חזית הזכוכית", en: "Side perspective of the outdoor kitchen counter, built-in grill, and house glass facade" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-14.webp",
+          title: { he: "מבט מבר החוץ אל הבריכה", en: "Pool View from Outdoor Bar Deck" },
+          caption: { he: "מבט מדק העץ המוצל של בר החוץ אל הבריכה ופינת האוכל", en: "View from the shaded bar deck past the tree toward the swimming pool and dining patio" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-15.webp",
+          title: { he: "מבואת כניסה וחצר פנימית ירוקה", en: "Entry Foyer & Landscaped Atrium" },
+          caption: { he: "מבואת הכניסה עם תאורת טבעות תלויה, נישות עץ ומבט אל פטיו זכוכית", en: "Foyer looking toward the glass courtyard atrium with ring chandeliers and recessed niches" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-16.webp",
+          title: { he: "ארון מבואת כניסה ונישות עץ", en: "Entry Wall Panels & Wood Niches" },
+          caption: { he: "קיר חיפוי מעוגל בגוון אפור בהיר עם שלוש נישות תצוגה מוארות מעץ", en: "Curved light-grey wall paneling with three vertical recessed walnut display niches" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-17.webp",
+          title: { he: "מעבר אל החלל הציבורי הפתוח", en: "Transition to Open Living & Dining" },
+          caption: { he: "מבט ממבואת הכניסה אל ארון היינות המעוגל, פינת האוכל והסלון", en: "Wide view from the entry gallery past the curved wine cabinet toward dining and living" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-18.webp",
+          title: { he: "חלל אירוח פתוח וארון יינות", en: "Open-Plan Interior & Wine Display" },
+          caption: { he: "חיבור זורם בין ארון היינות המואר, פינת האוכל וחלל הסלון", en: "Open-plan flow highlighting the lit walnut wine showcase, dining table, and salon" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-19.webp",
+          title: { he: "מטבח מעוצב ואי שיש מרכזי", en: "Modern Kitchen & Waterfall Island" },
+          caption: { he: "ארונות עץ אגוז, חזיתות לבנות עם פס הפרדה שחור ואי שיש עם כסאות בר", en: "Walnut tall cabinetry, white upper units with black trim, marble island, and bar stools" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-20.webp",
+          title: { he: "מבט לאורך אי המטבח", en: "Kitchen Island & Sink Perspective" },
+          caption: { he: "משטח שיש בהיר עם גידים טבעיים, כיור וברז שחור ומבט אל הספרייה", en: "Perspective along the veined marble island toward the sink and open bookshelf lounge" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-21.webp",
+          title: { he: "ציר מבט מהמטבח לבריכה", en: "Sightline from Kitchen to Pool" },
+          caption: { he: "מבט מהמטבח מעל שולחן האוכל הירוק אל ויטרינות היציאה לבריכה", en: "Axial view from behind the kitchen island across the green marble table to the pool" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-22.webp",
+          title: { he: "מבט מפינת האוכל אל המטבח", en: "Kitchen View from Dining Table" },
+          caption: { he: "אי המטבח עם מקרר יין מובנה, ארונות אגוז וחלון צד גבוה", en: "Kitchen framed from the green dining table showing the integrated wine fridge and island" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-23.webp",
+          title: { he: "ארון יינות מעוגל מעץ אגוז", en: "Curved Walnut Wine Display Cabinet" },
+          caption: { he: "חזית ישירה של יחידת היין הדו-צדדית עם זכוכית כהה ויצירת אמנות במרכז", en: "Straight-on elevation of the curved walnut wine cabinet with dual glass racks and art" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-24.webp",
+          title: { he: "פינת אוכל משיש ירוק", en: "Green Marble Dining Area" },
+          caption: { he: "שולחן אוכל משיש ירוק עמוק ל-8 סועדים תחת גוף תאורה דקורטיבי", en: "Deep green marble dining table with eight black chairs beneath a branching chandelier" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-25.webp",
+          title: { he: "מבט מפינת האוכל אל המבואה", en: "Dining Axis Toward Entry Foyer" },
+          caption: { he: "מבט לאורך פינת האוכל בחזרה אל ארון הכניסה, המטבח והספרייה", en: "Long-axis view down the dining table back toward the entry foyer niches and kitchen" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-26.webp",
+          title: { he: "פינת האוכל והסלון מול הנוף", en: "Dining & Living Facing Poolside" },
+          caption: { he: "שילוב חללי האירוח מול קיר הוויטרינות הפונה לבריכה ולדקלים", en: "Open dining and living perspective framed by floor-to-ceiling windows to the pool" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-27.webp",
+          title: { he: "החלל המרכזי וויטרינות היציאה", en: "Central Living Space & Glass Sliders" },
+          caption: { he: "סלון רחב ידיים משמאל, יציאה פנורמית לפרגולה במרכז וספרייה מימין", en: "Wide view showing the salon on the left, central glass doors to patio, and library right" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-28.webp",
+          title: { he: "סלון וקיר טלוויזיה מעץ אגוז", en: "Living Room & Walnut TV Feature Wall" },
+          caption: { he: "זווית צד של הסלון עם קיר עץ, כורסאות עור ושטיח ירוק תואם", en: "Oblique living room view with walnut TV wall, leather seating, and green area rug" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-29.webp",
+          title: { he: "חזית הסלון וקיר המדיה", en: "Living Salon Front Elevation" },
+          caption: { he: "מבט ישיר אל קיר הטלוויזיה מעץ אגוז בין שני חלונות אור גבוהים", en: "Direct living room view facing the walnut media wall flanked by tall garden windows" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-30.webp",
+          title: { he: "פינת קריאה וספרייה מעוצבת", en: "Library & Reading Lounge Nook" },
+          caption: { he: "שתי כורסאות קריאה מול ספריית קיר בנויה עם מדפי עץ ותאורה נסתרת", en: "Reading lounge with two leather chairs and a built-in wall bookshelf with cove lighting" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-31.webp",
+          title: { he: "מבט מהספרייה אל החלל המרכזי", en: "View from Library Across Living Space" },
+          caption: { he: "מבט רוחבי מפינת הקריאה אל ארון היינות, המטבח ופינת האוכל", en: "Perspective from the reading nook looking across toward the wine cabinet and kitchen" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-32.webp",
+          title: { he: "מבט מתוך הבית אל החצר והבריכה", en: "Interior View Out to Patio & Pool" },
+          caption: { he: "מבט דרך דלתות הזכוכית אל רחבת האירוח המקורה, בר החוץ והבריכה", en: "Looking out through black-framed glass sliders onto the covered pergola, bar, and pool" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-33-plan-general.jpg",
+          title: { he: "תוכנית קומת קרקע, חזיתות וחתכים", en: "Ground Floor Plan, Elevations & Sections" },
+          caption: { he: "גיליון תוכנית אדריכלית כללית הכולל תוכנית קומת קרקע 1:100, חזית דרומית וצפונית, חתכים א-א וב-ב ומבטי הדמיה", en: "Architectural presentation sheet featuring 1:100 ground floor plan, north & south elevations, sections A-A & B-B, and key renders" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-34-plan-kitchen.jpg",
+          title: { he: "תוכנית מטבח, חתכים והדמיות 1:25", en: "Kitchen Plan, Sections & 3D Views (1:25)" },
+          caption: { he: "גיליון תכנון מפורט למטבח ולארון היינות הכולל תוכנית 1:25, שלושה חתכים הנדסיים ומבטי תלת-ממד", en: "Detailed kitchen & wine cabinet sheet with 1:25 floor plan, three joinery sections, and 3D render views" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/s23/s23-35-plan-entry-library.jpg",
+          title: { he: "תכנון ארון מבואת כניסה ותכנון ספרייה", en: "Entry Closet & Library Joinery Plans" },
+          caption: { he: "גיליון נגרות מפורט הכולל תוכניות, חתכים ומבטי חזית לארון מבואת הכניסה ולספרייה בקנה מידה 1:25", en: "Detailed 1:25 joinery drawings, sections, and 3D views for the entry foyer closet and built-in library" },
           aspect: "compact"
         }
       ]

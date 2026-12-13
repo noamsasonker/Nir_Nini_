@@ -21,15 +21,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (window.location.hash) {
     setTimeout(() => {
-      try {
-        const hash = window.location.hash;
-        if (/^#[a-zA-Z0-9_\-]+$/.test(hash)) {
-          const target = document.querySelector(hash);
-          if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }
-      } catch (e) {}
+      const target = document.querySelector(window.location.hash);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }, 200);
   }
 });
@@ -40,8 +35,6 @@ document.addEventListener('DOMContentLoaded', () => {
 function renderPortfolioGrid() {
   const gridContainer = document.getElementById('projects-grid');
   if (!gridContainer || !window.portfolioData) return;
-
-  gridContainer.classList.add('is-revealed');
 
   const currentLang = document.documentElement.lang || 'he';
   const projects = window.portfolioData.projects;
@@ -102,17 +95,9 @@ function renderPortfolioGrid() {
           <span class="caption-cat">${catName}</span>
           <h3 class="caption-title">${title}</h3>
           <p class="caption-tagline">${tagline}</p>
-          <div class="caption-actions-group">
-            <div class="caption-action">
-              <span>${currentLang === 'en' ? 'Explore Project Gallery' : 'צפייה בגלריית הפרויקט המלאה'}</span>
-              <span class="caption-arrow">${currentLang === 'en' ? '→' : '←'}</span>
-            </div>
-            <a href="index.html?project=${encodeURIComponent(title)}#contact" class="btn-card-inquire" title="${currentLang === 'en' ? 'Interested in this project? Let\'s talk' : 'מתעניינים בפרויקט? בואו נדבר'}">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-              </svg>
-              <span>${currentLang === 'en' ? 'Interested? Let\'s talk' : 'מתעניינים בפרויקט? בואו נדבר'}</span>
-            </a>
+          <div class="caption-action">
+            <span>${currentLang === 'en' ? 'Explore Project Gallery' : 'צפייה בגלריית הפרויקט המלאה'}</span>
+            <span class="caption-arrow">${currentLang === 'en' ? '→' : '←'}</span>
           </div>
         </div>
       `;
@@ -120,17 +105,6 @@ function renderPortfolioGrid() {
       card.addEventListener('click', () => {
         openProjectModal(originalIndex);
       });
-
-      const cardInquireBtn = card.querySelector('.btn-card-inquire');
-      if (cardInquireBtn) {
-        cardInquireBtn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          if (typeof window.prefillProjectInquiry === 'function') {
-            e.preventDefault();
-            window.prefillProjectInquiry(title);
-          }
-        });
-      }
 
       gridContainer.appendChild(card);
     });
@@ -166,7 +140,7 @@ function renderPortfolioGrid() {
 
     // Build the Project Showcase Block
     const showcaseSection = document.createElement('section');
-    showcaseSection.className = 'project-showcase is-revealed';
+    showcaseSection.className = 'project-showcase reveal-on-scroll';
     showcaseSection.setAttribute('id', project.id);
 
     // 1. Showcase Header
@@ -182,12 +156,6 @@ function renderPortfolioGrid() {
           <p class="project-showcase-tagline">${tagline}</p>
         </div>
         <div class="project-header-cta">
-          <a href="index.html?project=${encodeURIComponent(title)}#contact" class="btn-project-inquire" title="${currentLang === 'en' ? 'Interested in this project? Let\'s talk' : 'מתעניינים בפרויקט? בואו נדבר'}">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-            </svg>
-            <span>${currentLang === 'en' ? 'Interested? Let\'s talk' : 'מתעניינים בפרויקט? בואו נדבר'}</span>
-          </a>
           <button class="btn-project-explore" data-project-index="${originalIndex}">
             <span>${currentLang === 'en' ? 'Full Project Showcase' : 'לצפייה בגלריית הפרויקט המלאה'}</span>
             <span class="btn-arrow">${currentLang === 'en' ? '→' : '←'}</span>
@@ -228,12 +196,6 @@ function renderPortfolioGrid() {
               <span class="tile-number">${String(imgIndex + 1).padStart(2, '0')}</span>
               <h4 class="tile-title">${imgTitle}</h4>
               <p class="tile-desc">${imgCaption}</p>
-              <a href="index.html?project=${encodeURIComponent(title + ' - ' + imgTitle)}#contact" class="tile-inquire-pill" title="${currentLang === 'en' ? 'Inquire about this view' : 'מתעניינים בפרויקט? בואו נדבר'}">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                </svg>
-                <span>${currentLang === 'en' ? 'Interested? Let\'s talk' : 'מתעניינים בפרויקט? בואו נדבר'}</span>
-              </a>
             </div>
             <div class="tile-zoom-icon" title="${currentLang === 'en' ? 'Zoom view' : 'הגדל מבט'}">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -275,14 +237,6 @@ function renderPortfolioGrid() {
         const pIdx = parseInt(tile.getAttribute('data-project-index'), 10);
         const iIdx = parseInt(tile.getAttribute('data-image-index'), 10);
         openProjectLightbox(pIdx, iIdx);
-      });
-    });
-
-    // Inquire pills stop propagation
-    const inquirePills = showcaseSection.querySelectorAll('.tile-inquire-pill');
-    inquirePills.forEach(pill => {
-      pill.addEventListener('click', (e) => {
-        e.stopPropagation();
       });
     });
 
@@ -361,21 +315,6 @@ function openProjectModal(index) {
   const galleryLink = document.getElementById('modal-gallery-link');
   if (galleryLink) {
     galleryLink.href = `gallery.html#${project.id}`;
-  }
-
-  // Update modal contact inquiry link
-  const modalContactLink = document.getElementById('modal-contact-link');
-  if (modalContactLink) {
-    const projTitle = project.title[currentLang] || project.title.he;
-    modalContactLink.href = `index.html?project=${encodeURIComponent(projTitle)}#contact`;
-    modalContactLink.onclick = (e) => {
-      const isIndex = window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || !window.location.pathname.includes('.html');
-      if (isIndex && typeof window.prefillProjectInquiry === 'function') {
-        e.preventDefault();
-        closeProjectModal();
-        window.prefillProjectInquiry(projTitle);
-      }
-    };
   }
 
   // Hero Image
@@ -685,28 +624,6 @@ function updateLightboxView() {
 
   if (counterEl) {
     counterEl.textContent = `${String(lightboxCurrentIndex + 1).padStart(2, '0')} / ${String(lightboxImages.length).padStart(2, '0')}`;
-  }
-
-  // Update Lightbox Contact CTA
-  const contactBtn = document.getElementById('lightbox-contact-btn');
-  if (contactBtn) {
-    const pName = currentItem.projectName ? (currentItem.projectName[currentLang] || currentItem.projectName.he) : '';
-    const imgTitle = currentItem.title ? (currentItem.title[currentLang] || currentItem.title.he) : '';
-    const paramVal = pName ? (imgTitle ? `${pName} - ${imgTitle}` : pName) : imgTitle;
-    contactBtn.href = `index.html?project=${encodeURIComponent(paramVal)}#contact`;
-    contactBtn.onclick = (e) => {
-      const isIndex = window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || !window.location.pathname.includes('.html');
-      if (isIndex && typeof window.prefillProjectInquiry === 'function') {
-        e.preventDefault();
-        closeLightbox();
-        closeProjectModal();
-        window.prefillProjectInquiry(paramVal);
-      }
-    };
-    const contactText = document.getElementById('lightbox-contact-text');
-    if (contactText) {
-      contactText.textContent = currentLang === 'en' ? "Interested? Let's talk" : "מתעניינים בפרויקט? בואו נדבר";
-    }
   }
 }
 
