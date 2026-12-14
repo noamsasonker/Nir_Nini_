@@ -42,308 +42,8 @@ const portfolioData = {
 
   projects: [
     {
-      id: "project-modern-villa",
-      number: "01",
-      title: { 
-        he: "D20", 
-        en: "D20" 
-      },
-      category: "villas",
-      categories: ["villas", "interiors", "renders"],
-      categoryName: { 
-        he: "וילות ובתים פרטיים", 
-        en: "Private Villas & Homes" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/villa-exterior.jpg",
-      tagline: {
-        he: "קומפוזיציה גיאומטרית עכשווית המשלבת קורות פלדה, חיפוי אבן טבעית ופרגולת עץ לחצר",
-        en: "Cantilevered steel framing, natural stone textures, and integrated shaded patio"
-      },
-      description: {
-        he: "תכנון אדריכלי מקיף לוילה צמודת קרקע בשתי קומות. הפרויקט כולל חזית גיאומטרית נקייה, קורת פלדה מסיבית מרחפת המצלה על רחבת הכניסה, חיפוי אבן טבעית מוקפד, בריכת שחייה פרטית, חצר אירוח עם דק עץ וסלון רחב ידיים עם מדרגות מרחפות ואדנית צמחייה פנימית.",
-        en: "Comprehensive architectural design for a two-story private villa, featuring crisp geometric massing, dramatic cantilevered steel canopy, chiseled natural stone accents, private pool, outdoor entertainment deck, and luminous open-plan living with floating stairs."
-      },
-      materials: [
-        { he: "חיפוי אבן טבעית מסותתת לקירות חוץ", en: "Chiseled Natural Stone Cladding" },
-        { he: "קורות פלדה שחורות מרחפות ופרגולת עץ", en: "Cantilevered Steel Beam & Timber Pergola" },
-        { he: "מפתחי אלומיניום וזכוכית מבודדת", en: "High-Performance Architectural Glazing" },
-        { he: "מדרגות עץ מרחפות עם אדנית פנימית", en: "Floating Timber Stairs & Indoor Planter" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/villa-exterior.jpg",
-          title: { he: "חזית ראשית ורחבת כניסה", en: "Main Facade & Entry Plaza" },
-          caption: { he: "קורת פלדה מרחפת המצלה על רחבת הכניסה ודק עץ", en: "Cantilevered steel canopy and wood deck" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/villa-stone-facade.jpg",
-          title: { he: "חזית מבנה בחיפוי אבן טבעית", en: "Natural Stone Cladding Facade" },
-          caption: { he: "חיפוי אבן טבעית יוקרתי, פתחים אנכיים כהים ופיתוח גינה בחזית", en: "Natural stone elevation with sleek vertical dark window framing" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/villa-living-wide.jpg",
-          title: { he: "סלון מרכזי רחב ידיים", en: "Spacious Open Living Salon" },
-          caption: { he: "חלל אירוח פתוח עם ספת מעצבים, נישת טלוויזיה ומדרגות", en: "Open living space with designer seating and stairs" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/villa-aerial-balcony.jpg",
-          title: { he: "מרפסת עליונה ומשרביית עץ", en: "Upper Balcony & Timber Slats" },
-          caption: { he: "מבט עילי על מרפסת הקומה העליונה ופסי עץ להצללה", en: "Elevated perspective of upper terrace and louvers" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/villa-patio-pergola.jpg",
-          title: { he: "חצר אירוח ופרגולת פלדה", en: "Entertaining Patio & Pergola" },
-          caption: { he: "רחבת אירוח מוצלת עם פינת ישיבה, דק עץ וסביבה ירוקה", en: "Shaded terrace with lounge seating and greenery" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/villa-garden-path.jpg",
-          title: { he: "שביל גינה ופיתוח נוף", en: "Garden Pathway & Landscaping" },
-          caption: { he: "שביל אבן היקפי מוקף מדשאה, סלעי נוי וקיר ירוק", en: "Perimeter stone path with lawn and green wall" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/villa-living-sofa.jpg",
-          title: { he: "פינת ישיבה אינטימית בסלון", en: "Curated Lounge Seating Area" },
-          caption: { he: "ספה מודולרית ודלתות הזזה מזכוכית הנפתחות אל הדק", en: "Modular sofa with glass sliders opening to deck" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/villa-kitchen.jpg",
-          title: { he: "מטבח מודרני ואי שיש", en: "Modern Kitchen & Marble Island" },
-          caption: { he: "ארונות שחורים בקו אפס, אי שיש מרכזי וחלון לחצר", en: "Matte black cabinetry, marble island, and window" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/villa-hall-stairs.jpg",
-          title: { he: "גרם מדרגות פנים ואדנית צמחייה", en: "Interior Stairs & Planted Garden" },
-          caption: { he: "גרם מדרגות פנים קל מעל אדנית צמחייה מוארת ומעקה שחור", en: "Floating staircase above illuminated indoor planter with black balusters" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
-      id: "project-luxury-estate",
-      number: "02",
-      title: { 
-        he: "Z10", 
-        en: "Z10" 
-      },
-      category: "villas",
-      categories: ["villas", "interiors", "renders"],
-      categoryName: { 
-        he: "וילות ובתים פרטיים", 
-        en: "Private Villas & Homes" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/estate/estate-facade-main.jpg",
-      tagline: {
-        he: "חזית מונומנטלית בגובה כפול, קירות מסך מזוגגים, סלון רחב עם פסנתר כנף ורחבת בריכה",
-        en: "Monumental double-height glass curtain wall, grand piano salon, and private pool deck"
-      },
-      description: {
-        he: "תכנון אדריכלי ברמה בינלאומית לאחוזת יוקרה מודרנית. המבנה מתאפיין בחלל כפול מונומנטלי עם קירות מסך מזוגגים בגובה שני מפלסים, חיפוי אבן טבעית מסותתת, סלון אירוח רחב ידיים עם פסנתר כנף, גרם מדרגות עץ מרחפות מעל גינה פנימית, בריכת שחייה מרהיבה עם רחבות שיזוף ומטבח חוץ ואירוח ייעודי.",
-        en: "World-class architectural planning for a modern luxury estate. Features a monumental double-height curtain wall spanning two full levels, rough chiseled limestone facades, a grand salon with acoustic grand piano, floating wooden stairs over an indoor garden, and an expansive pool terrace with outdoor culinary pavilion."
-      },
-      materials: [
-        { he: "קירות מסך מזוגגים בגובה כפול", en: "Two-Story Architectural Curtain Wall" },
-        { he: "חיפוי אבן טבעית מסותתת בגוון חם", en: "Warm Chiseled Natural Limestone" },
-        { he: "ריצוף פנים בפרקט פישבון יוקרתי", en: "Bespoke Herringbone Hardwood Flooring" },
-        { he: "בריכת שחייה בחיפוי פסיפס תכול", en: "Aquamarine Mosaic Tile Swimming Pool" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/estate/estate-facade-main.jpg",
-          title: { he: "חזית כניסה מונומנטלית בחלל כפול", en: "Monumental Double-Height Facade" },
-          caption: { he: "קיר מסך מזוגג בגובה שתי קומות, חיפוי אבן טבעית ועצי דקל", en: "Two-story glass curtain wall with chiseled stone and palms" },
-          aspect: "hero"
-        },
-        {
-          url: "assets/images/projects/estate/estate-living-piano.jpg",
-          title: { he: "חזית הוילה, רחבת חניה ורכבי יוקרה", en: "Residence Facade & Luxury Driveway" },
-          caption: { he: "מבט חוץ על חזית הוילה המודרנית, קיר מסך כפול ורחבת חניה ייצוגית", en: "Exterior perspective of the contemporary residence, double-height curtain wall and front driveway" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/estate/estate-glass-curtain.jpg",
-          title: { he: "שולחן אוכל שיש וחלל מטבח פתוח", en: "Open Kitchen & Black Marble Dining Suite" },
-          caption: { he: "פינת אוכל מרווחת עם שולחן שיש שחור, גופי תאורה מעוצבים וחיבור ישיר למטבח", en: "Spacious dining area with black marble table, designer pendant lights and open kitchen connection" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/estate/estate-pool-mosaic.jpg",
-          title: { he: "מדרגות מרחפות מעל גינה פנימית מוארת", en: "Floating Stairs over Illuminated Indoor Garden" },
-          caption: { he: "גרם מדרגות קל ומרחף עם מוטות פלדה לבנים ואדנית צמחייה מוארת בחלל הפנים", en: "Floating staircase suspended by white steel rods over an integrated, illuminated indoor planter" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/estate/estate-kitchen-dining.jpg",
-          title: { he: "אי שיש מרכזי ומערך ארונות מטבח גבוהים", en: "Marble Prep Island & Integrated Cabinetry" },
-          caption: { he: "אי מטבח יוקרתי משיש עם ברז זהב, ארונות גבוהים עם תנורים אינטגרליים ופתיחה לחצר", en: "Luxury marble prep island with brass tap, integrated tall oven tower and opening to patio" },
-          aspect: "medium"
-        },
-        {
-          url: "assets/images/projects/estate/estate-floating-stairs.jpg",
-          title: { he: "קיר כוח אדריכלי וויטרינת תצוגה מוארת", en: "Architectural Feature Wall & Lit Showcase" },
-          caption: { he: "קיר כוח בגימור טיח אדריכלי עם נישת תצוגה מזוגגת מוארת לפריטי אמנות", en: "Textured architectural accent wall featuring an illuminated glazed showcase niche for art" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-pool-elevation.jpg",
-          title: { he: "גרם מדרגות מרחף עם תאורת קיר שקועה", en: "Floating Staircase with Recessed Handrail Channel" },
-          caption: { he: "מבט ישיר אל גרם המדרגות המרחף, תעלת תאורה שקועה במעקה וצמחייה טבעית בבסיס", en: "Direct view of floating steps, recessed wall lighting line and integrated lush indoor planter" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-bbq-pavilion.jpg",
-          title: { he: "מבט פינתי על חזית הזכוכית והחיפוי היוקרתי", en: "Corner Villa Facade & Double-Height Glazing" },
-          caption: { he: "שילוב אלגנטי של זכוכית כפולה, חיפוי אבן טבעית ורחבת חוץ מרוצפת", en: "Elegant combination of two-story glass facade, natural stone cladding and paved driveway" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-deck-lounge.jpg",
-          title: { he: "בריכת שחייה פרטית ורחבת אירוח חיצונית", en: "Private Swimming Pool & Outdoor Terrace" },
-          caption: { he: "בריכת שחייה מרוצפת פסיפס, ביתן אירוח ומטבח חוץ עם משרבייה דקורטיבית", en: "Mosaic-tiled private swimming pool, poolside pavilion and decorative stone mashrabiya" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-aerial-massing.jpg",
-          title: { he: "סלון אירוח בחלל כפול עם שנדליר קריסטל", en: "Double-Height Salon & Grand Chandelier" },
-          caption: { he: "חלל מגורים מפואר בגובה כפול עם וילונות ענק, שנדליר יוקרתי וריהוט מוקפד", en: "Magnificent double-height living room with grand chandelier, full-height drapes and custom furniture" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-exterior-corner.jpg",
-          title: { he: "רחבת דק עץ ופינת לאונג' חיצונית", en: "Outdoor Deck Lounge & Hanging Swing Chair" },
-          caption: { he: "דק עץ יוקרתי עם ספת לאונג' מעוגלת, כורסה תלויה וצמחייה טרופית סביב הבריכה", en: "Wood deck terrace with curved lounge sofa, hanging swing chair and tropical landscaping" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-poolside-patio.jpg",
-          title: { he: "משטח עבודה, כיריים וקולט אדים מחורץ", en: "Kitchen Cooktop Counter & Fluted Hood" },
-          caption: { he: "משטח שיש רחב עם כיריים אינטגרליות, חיפוי קיר תואם וקולט אדים מחורץ בתאורת לד", en: "Marble cooktop counter, integrated hob, matching splashback and fluted hood with LED lighting" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-facade-detail.jpg",
-          title: { he: "מבט צידי ואחורי על נפחי הוילה והבריכה", en: "Side & Rear Elevation with Rooftop Structure" },
-          caption: { he: "קומפוזיציה אדריכלית המשלבת מסגרת פרגולה בגג, גינה ירוקה ובריכת שחייה צלולה", en: "Architectural composition showing rooftop pergola frame, manicured lawn and swimming pool" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-gate-driveway.jpg",
-          title: { he: "שולחן אירוח מואר בתאורת לד מעוצבת", en: "Modern Dining Table with Integrated LED Line" },
-          caption: { he: "שולחן אוכל שחור עם פס תאורת לד היקפי בבסיסו, לצד אי המטבח המרכזי", en: "Black dining table with integrated LED accent line at the base, alongside central kitchen island" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-garden-pathway.jpg",
-          title: { he: "מטבח חוץ מאובזר ופרגולת אירוח", en: "Outdoor Kitchen Pavilion & Concrete Pergola" },
-          caption: { he: "ביתן אירוח חיצוני עם מטבח חוץ מלא, משטח עבודה, כיור ופרגולת בטון מוצלת", en: "Fully equipped outdoor kitchen with sink, prep counter, and shaded concrete pergola" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-kitchen-island.jpg",
-          title: { he: "סלון ייצוגי ופסנתר כנף בחלל המגורים", en: "Grand Piano Salon & Living Lounge" },
-          caption: { he: "פינת אירוח יוקרתית עם פסנתר כנף שחור, תמונת אמנות ענקית וריהוט מעוצב", en: "Prestigious living area featuring a black grand piano, monumental artwork and designer seating" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-kitchen-prep.jpg",
-          title: { he: "אי שיש מרכזי וברז פליז מוזהב", en: "Marble Island & Brass Gooseneck Tap" },
-          caption: { he: "אי עבודה משיש איכותי עם כיור שקוע, ברז צוואר ברבור מוזהב ומבט למשטח הכיריים", en: "Fine marble island with undermount sink, brushed brass gooseneck tap and cooktop background" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-kitchen-bar.jpg",
-          title: { he: "בריכת שחייה בפסיפס תכול ומיטות שיזוף", en: "Mosaic Tiled Pool & Sun Loungers" },
-          caption: { he: "רחבת שיזוף עם מיטות שכיבה על שפת בריכת שחייה מרוצפת פסיפס יוקרתי ועצי דקל", en: "Tanning terrace with luxury sun loungers alongside azure mosaic-tiled pool and palms" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-kitchen-corridor.jpg",
-          title: { he: "שביל דק עץ היקפי וצמחייה טרופית", en: "Perimeter Deck Pathway & Tropical Greenery" },
-          caption: { he: "שביל הליכה מרוצף דק עץ לאורך חזית האבן, עם עצי דקל ותאורת גן שקועה", en: "Wood deck walkway along the natural stone facade, flanked by palm trees and recessed lighting" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-dining-stairs.jpg",
-          title: { he: "שולחן אוכל שיש ואי עבודה מרכזי", en: "Marble Dining Suite & Island Counter" },
-          caption: { he: "מבט חזיתי על שולחן האוכל השחור, אי השיש עם ברז הפליז ומדרגות הריחוף ברקע", en: "Direct view of black marble dining table, marble island with brass tap and stairs in background" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-living-foyer.jpg",
-          title: { he: "זרימה מרחבית בין המטבח לפינת האוכל", en: "Kitchen to Dining Open Circulation" },
-          caption: { he: "מבט אורכי לאורך אי העבודה ומערך הנגרות הגבוהה המובילים אל פינת האוכל", en: "Longitudinal perspective past kitchen island and tall cabinetry towards the dining area" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-stairs-perspective.jpg",
-          title: { he: "מבואת כניסה ראשית ומדרגות מוארות", en: "Main Entrance Portal & Illuminated Steps" },
-          caption: { he: "כניסה ראשית מרשימה עם מדרגות מרחפות ומוארות, דלת ביטחון מעוצבת ופרגולת בטון", en: "Striking main entryway with floating illuminated steps, designer door and concrete canopy" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-foyer-display.jpg",
-          title: { he: "קיר אמנות, פסנתר כנף ופסל אריה", en: "Feature Art Wall, Piano & Lion Sculpture" },
-          caption: { he: "קיר כוח ייצוגי המשלב פסנתר שחור, פסל אריה אדריכלי ויצירת אמנות מונומנטלית", en: "Focal art wall featuring black grand piano, architectural lion sculpture and monumental canvas" },
-          aspect: "compact"
-        },
-        {
-          url: "assets/images/projects/estate/estate-salon-art.jpg",
-          title: { he: "מבט ממימי הבריכה לחזית האבן הכפולה", en: "Water-Level View of Double-Height Stone Facade" },
-          caption: { he: "השתקפות חזית האבן המרשימה ולוחות המשרבייה במימי בריכת השחייה הצלולה", en: "Reflection of the monumental stone facade and mashrabiya screens across the clear pool" },
-          aspect: "compact"
-        }
-      ]
-    },
-    {
-      id: "project-b10",
-      number: "03",
-      title: { 
-        he: "B10", 
-        en: "B10" 
-      },
-      category: "villas",
-      categories: ["villas", "renders"],
-      categoryName: { 
-        he: "וילות ובתים פרטיים", 
-        en: "Private Villas & Homes" 
-      },
-      year: "2026",
-      heroImage: "assets/images/projects/b10-facade.jpg",
-      tagline: {
-        he: "תכנון וילה מודרנית צמודת קרקע, קורות הצללה, פרגולה עילית ובריכת שחייה פרטית",
-        en: "Modern single-story villa architecture with integrated pergola and private pool"
-      },
-      description: {
-        he: "תכנון אדריכלי והדמיית תלת-ממד מתקדמת לוילת יוקרה צמודת קרקע – דגם B10. התכנון מתאפיין בשפה אדריכלית עכשווית, קורות הצללה עליונות מבטון, חיפוי אבן טבעית חמה בחזית, דלת כניסה מרשימה מעץ, ויטרינות זכוכית רחבות ורחבת בריכת שחייה פרטית מוקפת פיתוח שטח וגידור עץ מודרני.",
-        en: "Architectural design and advanced 3D visualization for luxury private residence B10. Featuring clean modern geometry, overhead concrete pergola louvers, warm natural stone facade accents, bespoke timber entrance door, expansive glass apertures, and a private swimming pool with integrated landscape fencing."
-      },
-      materials: [
-        { he: "קורות הצללה ופרגולה עליונה מבטון אדריכלי", en: "Architectural Concrete Pergola Louvers" },
-        { he: "חיפוי אבן טבעית מסותתת בחזית הכניסה", en: "Chiseled Natural Stone Facade Cladding" },
-        { he: "גידור עץ מודרני ושער כניסה אינטגרלי", en: "Contemporary Horizontal Timber Fencing & Gate" },
-        { he: "בריכת שחייה פרטית מרוצפת עם רחבת שיזוף", en: "Private In-Ground Swimming Pool & Sun Terrace" }
-      ],
-      gallery: [
-        {
-          url: "assets/images/projects/b10-facade.jpg",
-          title: { he: "חזית ראשית ופיתוח שטח – B10", en: "Main Facade & Landscape – B10" },
-          caption: { he: "מבט פנורמי על וילת B10, קורות ההצללה, שער הכניסה והבריכה", en: "Front architectural perspective of Villa B10 with pergola and pool" },
-          aspect: "hero"
-        }
-      ]
-    },
-    {
       id: "project-s23-private-residence",
-      number: "04",
+      number: "01",
       title: {
         he: "S23",
         en: "S23"
@@ -579,6 +279,306 @@ const portfolioData = {
           url: "assets/images/projects/s23/s23-35-plan-entry-library.jpg",
           title: { he: "תכנון ארון מבואת כניסה ותכנון ספרייה", en: "Entry Closet & Library Joinery Plans" },
           caption: { he: "גיליון נגרות מפורט הכולל תוכניות, חתכים ומבטי חזית לארון מבואת הכניסה ולספרייה בקנה מידה 1:25", en: "Detailed 1:25 joinery drawings, sections, and 3D views for the entry foyer closet and built-in library" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-luxury-estate",
+      number: "02",
+      title: { 
+        he: "Z10", 
+        en: "Z10" 
+      },
+      category: "villas",
+      categories: ["villas", "interiors", "renders"],
+      categoryName: { 
+        he: "וילות ובתים פרטיים", 
+        en: "Private Villas & Homes" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/estate/estate-facade-main.jpg",
+      tagline: {
+        he: "חזית מונומנטלית בגובה כפול, קירות מסך מזוגגים, סלון רחב עם פסנתר כנף ורחבת בריכה",
+        en: "Monumental double-height glass curtain wall, grand piano salon, and private pool deck"
+      },
+      description: {
+        he: "תכנון אדריכלי ברמה בינלאומית לאחוזת יוקרה מודרנית. המבנה מתאפיין בחלל כפול מונומנטלי עם קירות מסך מזוגגים בגובה שני מפלסים, חיפוי אבן טבעית מסותתת, סלון אירוח רחב ידיים עם פסנתר כנף, גרם מדרגות עץ מרחפות מעל גינה פנימית, בריכת שחייה מרהיבה עם רחבות שיזוף ומטבח חוץ ואירוח ייעודי.",
+        en: "World-class architectural planning for a modern luxury estate. Features a monumental double-height curtain wall spanning two full levels, rough chiseled limestone facades, a grand salon with acoustic grand piano, floating wooden stairs over an indoor garden, and an expansive pool terrace with outdoor culinary pavilion."
+      },
+      materials: [
+        { he: "קירות מסך מזוגגים בגובה כפול", en: "Two-Story Architectural Curtain Wall" },
+        { he: "חיפוי אבן טבעית מסותתת בגוון חם", en: "Warm Chiseled Natural Limestone" },
+        { he: "ריצוף פנים בפרקט פישבון יוקרתי", en: "Bespoke Herringbone Hardwood Flooring" },
+        { he: "בריכת שחייה בחיפוי פסיפס תכול", en: "Aquamarine Mosaic Tile Swimming Pool" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/estate/estate-facade-main.jpg",
+          title: { he: "חזית כניסה מונומנטלית בחלל כפול", en: "Monumental Double-Height Facade" },
+          caption: { he: "קיר מסך מזוגג בגובה שתי קומות, חיפוי אבן טבעית ועצי דקל", en: "Two-story glass curtain wall with chiseled stone and palms" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/estate/estate-living-piano.jpg",
+          title: { he: "חזית הוילה, רחבת חניה ורכבי יוקרה", en: "Residence Facade & Luxury Driveway" },
+          caption: { he: "מבט חוץ על חזית הוילה המודרנית, קיר מסך כפול ורחבת חניה ייצוגית", en: "Exterior perspective of the contemporary residence, double-height curtain wall and front driveway" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/estate/estate-glass-curtain.jpg",
+          title: { he: "שולחן אוכל שיש וחלל מטבח פתוח", en: "Open Kitchen & Black Marble Dining Suite" },
+          caption: { he: "פינת אוכל מרווחת עם שולחן שיש שחור, גופי תאורה מעוצבים וחיבור ישיר למטבח", en: "Spacious dining area with black marble table, designer pendant lights and open kitchen connection" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/estate/estate-pool-mosaic.jpg",
+          title: { he: "מדרגות מרחפות מעל גינה פנימית מוארת", en: "Floating Stairs over Illuminated Indoor Garden" },
+          caption: { he: "גרם מדרגות קל ומרחף עם מוטות פלדה לבנים ואדנית צמחייה מוארת בחלל הפנים", en: "Floating staircase suspended by white steel rods over an integrated, illuminated indoor planter" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/estate/estate-kitchen-dining.jpg",
+          title: { he: "אי שיש מרכזי ומערך ארונות מטבח גבוהים", en: "Marble Prep Island & Integrated Cabinetry" },
+          caption: { he: "אי מטבח יוקרתי משיש עם ברז זהב, ארונות גבוהים עם תנורים אינטגרליים ופתיחה לחצר", en: "Luxury marble prep island with brass tap, integrated tall oven tower and opening to patio" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/estate/estate-floating-stairs.jpg",
+          title: { he: "קיר כוח אדריכלי וויטרינת תצוגה מוארת", en: "Architectural Feature Wall & Lit Showcase" },
+          caption: { he: "קיר כוח בגימור טיח אדריכלי עם נישת תצוגה מזוגגת מוארת לפריטי אמנות", en: "Textured architectural accent wall featuring an illuminated glazed showcase niche for art" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-pool-elevation.jpg",
+          title: { he: "גרם מדרגות מרחף עם תאורת קיר שקועה", en: "Floating Staircase with Recessed Handrail Channel" },
+          caption: { he: "מבט ישיר אל גרם המדרגות המרחף, תעלת תאורה שקועה במעקה וצמחייה טבעית בבסיס", en: "Direct view of floating steps, recessed wall lighting line and integrated lush indoor planter" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-bbq-pavilion.jpg",
+          title: { he: "מבט פינתי על חזית הזכוכית והחיפוי היוקרתי", en: "Corner Villa Facade & Double-Height Glazing" },
+          caption: { he: "שילוב אלגנטי של זכוכית כפולה, חיפוי אבן טבעית ורחבת חוץ מרוצפת", en: "Elegant combination of two-story glass facade, natural stone cladding and paved driveway" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-deck-lounge.jpg",
+          title: { he: "בריכת שחייה פרטית ורחבת אירוח חיצונית", en: "Private Swimming Pool & Outdoor Terrace" },
+          caption: { he: "בריכת שחייה מרוצפת פסיפס, ביתן אירוח ומטבח חוץ עם משרבייה דקורטיבית", en: "Mosaic-tiled private swimming pool, poolside pavilion and decorative stone mashrabiya" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-aerial-massing.jpg",
+          title: { he: "סלון אירוח בחלל כפול עם שנדליר קריסטל", en: "Double-Height Salon & Grand Chandelier" },
+          caption: { he: "חלל מגורים מפואר בגובה כפול עם וילונות ענק, שנדליר יוקרתי וריהוט מוקפד", en: "Magnificent double-height living room with grand chandelier, full-height drapes and custom furniture" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-exterior-corner.jpg",
+          title: { he: "רחבת דק עץ ופינת לאונג' חיצונית", en: "Outdoor Deck Lounge & Hanging Swing Chair" },
+          caption: { he: "דק עץ יוקרתי עם ספת לאונג' מעוגלת, כורסה תלויה וצמחייה טרופית סביב הבריכה", en: "Wood deck terrace with curved lounge sofa, hanging swing chair and tropical landscaping" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-poolside-patio.jpg",
+          title: { he: "משטח עבודה, כיריים וקולט אדים מחורץ", en: "Kitchen Cooktop Counter & Fluted Hood" },
+          caption: { he: "משטח שיש רחב עם כיריים אינטגרליות, חיפוי קיר תואם וקולט אדים מחורץ בתאורת לד", en: "Marble cooktop counter, integrated hob, matching splashback and fluted hood with LED lighting" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-facade-detail.jpg",
+          title: { he: "מבט צידי ואחורי על נפחי הוילה והבריכה", en: "Side & Rear Elevation with Rooftop Structure" },
+          caption: { he: "קומפוזיציה אדריכלית המשלבת מסגרת פרגולה בגג, גינה ירוקה ובריכת שחייה צלולה", en: "Architectural composition showing rooftop pergola frame, manicured lawn and swimming pool" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-gate-driveway.jpg",
+          title: { he: "שולחן אירוח מואר בתאורת לד מעוצבת", en: "Modern Dining Table with Integrated LED Line" },
+          caption: { he: "שולחן אוכל שחור עם פס תאורת לד היקפי בבסיסו, לצד אי המטבח המרכזי", en: "Black dining table with integrated LED accent line at the base, alongside central kitchen island" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-garden-pathway.jpg",
+          title: { he: "מטבח חוץ מאובזר ופרגולת אירוח", en: "Outdoor Kitchen Pavilion & Concrete Pergola" },
+          caption: { he: "ביתן אירוח חיצוני עם מטבח חוץ מלא, משטח עבודה, כיור ופרגולת בטון מוצלת", en: "Fully equipped outdoor kitchen with sink, prep counter, and shaded concrete pergola" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-kitchen-island.jpg",
+          title: { he: "סלון ייצוגי ופסנתר כנף בחלל המגורים", en: "Grand Piano Salon & Living Lounge" },
+          caption: { he: "פינת אירוח יוקרתית עם פסנתר כנף שחור, תמונת אמנות ענקית וריהוט מעוצב", en: "Prestigious living area featuring a black grand piano, monumental artwork and designer seating" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-kitchen-prep.jpg",
+          title: { he: "אי שיש מרכזי וברז פליז מוזהב", en: "Marble Island & Brass Gooseneck Tap" },
+          caption: { he: "אי עבודה משיש איכותי עם כיור שקוע, ברז צוואר ברבור מוזהב ומבט למשטח הכיריים", en: "Fine marble island with undermount sink, brushed brass gooseneck tap and cooktop background" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-kitchen-bar.jpg",
+          title: { he: "בריכת שחייה בפסיפס תכול ומיטות שיזוף", en: "Mosaic Tiled Pool & Sun Loungers" },
+          caption: { he: "רחבת שיזוף עם מיטות שכיבה על שפת בריכת שחייה מרוצפת פסיפס יוקרתי ועצי דקל", en: "Tanning terrace with luxury sun loungers alongside azure mosaic-tiled pool and palms" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-kitchen-corridor.jpg",
+          title: { he: "שביל דק עץ היקפי וצמחייה טרופית", en: "Perimeter Deck Pathway & Tropical Greenery" },
+          caption: { he: "שביל הליכה מרוצף דק עץ לאורך חזית האבן, עם עצי דקל ותאורת גן שקועה", en: "Wood deck walkway along the natural stone facade, flanked by palm trees and recessed lighting" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-dining-stairs.jpg",
+          title: { he: "שולחן אוכל שיש ואי עבודה מרכזי", en: "Marble Dining Suite & Island Counter" },
+          caption: { he: "מבט חזיתי על שולחן האוכל השחור, אי השיש עם ברז הפליז ומדרגות הריחוף ברקע", en: "Direct view of black marble dining table, marble island with brass tap and stairs in background" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-living-foyer.jpg",
+          title: { he: "זרימה מרחבית בין המטבח לפינת האוכל", en: "Kitchen to Dining Open Circulation" },
+          caption: { he: "מבט אורכי לאורך אי העבודה ומערך הנגרות הגבוהה המובילים אל פינת האוכל", en: "Longitudinal perspective past kitchen island and tall cabinetry towards the dining area" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-stairs-perspective.jpg",
+          title: { he: "מבואת כניסה ראשית ומדרגות מוארות", en: "Main Entrance Portal & Illuminated Steps" },
+          caption: { he: "כניסה ראשית מרשימה עם מדרגות מרחפות ומוארות, דלת ביטחון מעוצבת ופרגולת בטון", en: "Striking main entryway with floating illuminated steps, designer door and concrete canopy" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-foyer-display.jpg",
+          title: { he: "קיר אמנות, פסנתר כנף ופסל אריה", en: "Feature Art Wall, Piano & Lion Sculpture" },
+          caption: { he: "קיר כוח ייצוגי המשלב פסנתר שחור, פסל אריה אדריכלי ויצירת אמנות מונומנטלית", en: "Focal art wall featuring black grand piano, architectural lion sculpture and monumental canvas" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/estate/estate-salon-art.jpg",
+          title: { he: "מבט ממימי הבריכה לחזית האבן הכפולה", en: "Water-Level View of Double-Height Stone Facade" },
+          caption: { he: "השתקפות חזית האבן המרשימה ולוחות המשרבייה במימי בריכת השחייה הצלולה", en: "Reflection of the monumental stone facade and mashrabiya screens across the clear pool" },
+          aspect: "compact"
+        }
+      ]
+    },
+    {
+      id: "project-b10",
+      number: "03",
+      title: { 
+        he: "B10", 
+        en: "B10" 
+      },
+      category: "villas",
+      categories: ["villas", "renders"],
+      categoryName: { 
+        he: "וילות ובתים פרטיים", 
+        en: "Private Villas & Homes" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/b10-facade.jpg",
+      tagline: {
+        he: "תכנון וילה מודרנית צמודת קרקע, קורות הצללה, פרגולה עילית ובריכת שחייה פרטית",
+        en: "Modern single-story villa architecture with integrated pergola and private pool"
+      },
+      description: {
+        he: "תכנון אדריכלי והדמיית תלת-ממד מתקדמת לוילת יוקרה צמודת קרקע – דגם B10. התכנון מתאפיין בשפה אדריכלית עכשווית, קורות הצללה עליונות מבטון, חיפוי אבן טבעית חמה בחזית, דלת כניסה מרשימה מעץ, ויטרינות זכוכית רחבות ורחבת בריכת שחייה פרטית מוקפת פיתוח שטח וגידור עץ מודרני.",
+        en: "Architectural design and advanced 3D visualization for luxury private residence B10. Featuring clean modern geometry, overhead concrete pergola louvers, warm natural stone facade accents, bespoke timber entrance door, expansive glass apertures, and a private swimming pool with integrated landscape fencing."
+      },
+      materials: [
+        { he: "קורות הצללה ופרגולה עליונה מבטון אדריכלי", en: "Architectural Concrete Pergola Louvers" },
+        { he: "חיפוי אבן טבעית מסותתת בחזית הכניסה", en: "Chiseled Natural Stone Facade Cladding" },
+        { he: "גידור עץ מודרני ושער כניסה אינטגרלי", en: "Contemporary Horizontal Timber Fencing & Gate" },
+        { he: "בריכת שחייה פרטית מרוצפת עם רחבת שיזוף", en: "Private In-Ground Swimming Pool & Sun Terrace" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/b10-facade.jpg",
+          title: { he: "חזית ראשית ופיתוח שטח – B10", en: "Main Facade & Landscape – B10" },
+          caption: { he: "מבט פנורמי על וילת B10, קורות ההצללה, שער הכניסה והבריכה", en: "Front architectural perspective of Villa B10 with pergola and pool" },
+          aspect: "hero"
+        }
+      ]
+    },
+    {
+      id: "project-modern-villa",
+      number: "04",
+      title: { 
+        he: "D20", 
+        en: "D20" 
+      },
+      category: "villas",
+      categories: ["villas", "interiors", "renders"],
+      categoryName: { 
+        he: "וילות ובתים פרטיים", 
+        en: "Private Villas & Homes" 
+      },
+      year: "2026",
+      heroImage: "assets/images/projects/villa-exterior.jpg",
+      tagline: {
+        he: "קומפוזיציה גיאומטרית עכשווית המשלבת קורות פלדה, חיפוי אבן טבעית ופרגולת עץ לחצר",
+        en: "Cantilevered steel framing, natural stone textures, and integrated shaded patio"
+      },
+      description: {
+        he: "תכנון אדריכלי מקיף לוילה צמודת קרקע בשתי קומות. הפרויקט כולל חזית גיאומטרית נקייה, קורת פלדה מסיבית מרחפת המצלה על רחבת הכניסה, חיפוי אבן טבעית מוקפד, בריכת שחייה פרטית, חצר אירוח עם דק עץ וסלון רחב ידיים עם מדרגות מרחפות ואדנית צמחייה פנימית.",
+        en: "Comprehensive architectural design for a two-story private villa, featuring crisp geometric massing, dramatic cantilevered steel canopy, chiseled natural stone accents, private pool, outdoor entertainment deck, and luminous open-plan living with floating stairs."
+      },
+      materials: [
+        { he: "חיפוי אבן טבעית מסותתת לקירות חוץ", en: "Chiseled Natural Stone Cladding" },
+        { he: "קורות פלדה שחורות מרחפות ופרגולת עץ", en: "Cantilevered Steel Beam & Timber Pergola" },
+        { he: "מפתחי אלומיניום וזכוכית מבודדת", en: "High-Performance Architectural Glazing" },
+        { he: "מדרגות עץ מרחפות עם אדנית פנימית", en: "Floating Timber Stairs & Indoor Planter" }
+      ],
+      gallery: [
+        {
+          url: "assets/images/projects/villa-exterior.jpg",
+          title: { he: "חזית ראשית ורחבת כניסה", en: "Main Facade & Entry Plaza" },
+          caption: { he: "קורת פלדה מרחפת המצלה על רחבת הכניסה ודק עץ", en: "Cantilevered steel canopy and wood deck" },
+          aspect: "hero"
+        },
+        {
+          url: "assets/images/projects/villa-stone-facade.jpg",
+          title: { he: "חזית מבנה בחיפוי אבן טבעית", en: "Natural Stone Cladding Facade" },
+          caption: { he: "חיפוי אבן טבעית יוקרתי, פתחים אנכיים כהים ופיתוח גינה בחזית", en: "Natural stone elevation with sleek vertical dark window framing" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/villa-living-wide.jpg",
+          title: { he: "סלון מרכזי רחב ידיים", en: "Spacious Open Living Salon" },
+          caption: { he: "חלל אירוח פתוח עם ספת מעצבים, נישת טלוויזיה ומדרגות", en: "Open living space with designer seating and stairs" },
+          aspect: "medium"
+        },
+        {
+          url: "assets/images/projects/villa-aerial-balcony.jpg",
+          title: { he: "מרפסת עליונה ומשרביית עץ", en: "Upper Balcony & Timber Slats" },
+          caption: { he: "מבט עילי על מרפסת הקומה העליונה ופסי עץ להצללה", en: "Elevated perspective of upper terrace and louvers" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/villa-patio-pergola.jpg",
+          title: { he: "חצר אירוח ופרגולת פלדה", en: "Entertaining Patio & Pergola" },
+          caption: { he: "רחבת אירוח מוצלת עם פינת ישיבה, דק עץ וסביבה ירוקה", en: "Shaded terrace with lounge seating and greenery" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/villa-garden-path.jpg",
+          title: { he: "שביל גינה ופיתוח נוף", en: "Garden Pathway & Landscaping" },
+          caption: { he: "שביל אבן היקפי מוקף מדשאה, סלעי נוי וקיר ירוק", en: "Perimeter stone path with lawn and green wall" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/villa-living-sofa.jpg",
+          title: { he: "פינת ישיבה אינטימית בסלון", en: "Curated Lounge Seating Area" },
+          caption: { he: "ספה מודולרית ודלתות הזזה מזכוכית הנפתחות אל הדק", en: "Modular sofa with glass sliders opening to deck" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/villa-kitchen.jpg",
+          title: { he: "מטבח מודרני ואי שיש", en: "Modern Kitchen & Marble Island" },
+          caption: { he: "ארונות שחורים בקו אפס, אי שיש מרכזי וחלון לחצר", en: "Matte black cabinetry, marble island, and window" },
+          aspect: "compact"
+        },
+        {
+          url: "assets/images/projects/villa-hall-stairs.jpg",
+          title: { he: "גרם מדרגות פנים ואדנית צמחייה", en: "Interior Stairs & Planted Garden" },
+          caption: { he: "גרם מדרגות פנים קל מעל אדנית צמחייה מוארת ומעקה שחור", en: "Floating staircase above illuminated indoor planter with black balusters" },
           aspect: "compact"
         }
       ]
