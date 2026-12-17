@@ -960,6 +960,10 @@ function initCinematicServicesProcess() {
   const video = document.getElementById('services-scroll-video');
 
   let currentActiveStep = 1;
+  let targetProgress = 0;
+  let currentProgress = 0;
+  let rafId = null;
+  let lastSeekTime = 0;
 
   function updateActiveStep(stepNum) {
     if (stepNum === currentActiveStep) return;
@@ -987,22 +991,81 @@ function initCinematicServicesProcess() {
     updateActiveStep(stepNum);
   }
 
+  function syncVideoToProgress(progress, force) {
+    if (!video || video.readyState < 1 || !isFinite(video.duration) || video.duration <= 0) {
+      return;
+    }
+    const now = performance.now();
+    if (!force && (video.seeking || now - lastSeekTime < 50)) {
+      return;
+    }
+    const maxTime = Math.max(0, video.duration - 0.02);
+    const targetTime = Math.max(0, Math.min(maxTime, progress * maxTime));
+    if (Math.abs(video.currentTime - targetTime) > 0.04) {
+      lastSeekTime = now;
+      video.currentTime = targetTime;
+    }
+  }
+
+  function tick() {
+    const diff = targetProgress - currentProgress;
+    if (Math.abs(diff) <= 0.002) {
+      currentProgress = targetProgress;
+    } else {
+      currentProgress += diff * 0.18;
+    }
+
+    applyUIProgress(currentProgress);
+    syncVideoToProgress(currentProgress, false);
+
+    if (Math.abs(targetProgress - currentProgress) > 0.002) {
+      rafId = requestAnimationFrame(tick);
+    } else {
+      rafId = null;
+      syncVideoToProgress(currentProgress, true);
+    }
+  }
+
+  function scheduleTick() {
+    if (!rafId) {
+      rafId = requestAnimationFrame(tick);
+    }
+  }
+
+  function computeScrollProgress() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const rect = section.getBoundingClientRect();
+    const startTop = vh * 0.8;
+    const endTop = vh * 0.25 - rect.height * 0.55;
+    const span = Math.max(1, startTop - endTop);
+    return Math.max(0, Math.min(1, (startTop - rect.top) / span));
+  }
+
+  function onScrollOrResize() {
+    targetProgress = computeScrollProgress();
+    scheduleTick();
+  }
+
   if (video) {
-    video.addEventListener('timeupdate', () => {
-      if (isFinite(video.duration) && video.duration > 0) {
-        applyUIProgress(video.currentTime / video.duration);
+    video.pause();
+    video.addEventListener('loadedmetadata', () => {
+      video.pause();
+      targetProgress = computeScrollProgress();
+      currentProgress = targetProgress;
+      applyUIProgress(currentProgress);
+      syncVideoToProgress(currentProgress, true);
+    });
+    video.addEventListener('seeked', () => {
+      if (Math.abs(targetProgress - currentProgress) <= 0.002) {
+        syncVideoToProgress(currentProgress, true);
       }
     });
   }
 
   // Interactive Click on Step Cards or Timeline Nodes
   function handleManualStepClick(stepNum) {
-    const targetProgress = stepNum === 1 ? 0 : stepNum / 5;
-    applyUIProgress(targetProgress);
-    if (video && video.readyState >= 1 && isFinite(video.duration) && video.duration > 0) {
-      video.currentTime = Math.min(video.duration - 0.05, Math.max(0, ((stepNum - 1) / 5) * video.duration));
-      video.play().catch(() => {});
-    }
+    targetProgress = stepNum === 1 ? 0 : stepNum / 5;
+    scheduleTick();
   }
 
   stepCards.forEach(card => {
@@ -1022,25 +1085,17 @@ function initCinematicServicesProcess() {
   });
 
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    targetProgress = 1;
+    currentProgress = 1;
     applyUIProgress(1);
+    syncVideoToProgress(1, true);
     return;
   }
 
-  // Smooth hardware-accelerated play when section is in viewport, pause when offscreen
-  if ('IntersectionObserver' in window && video) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          video.play().catch(() => {});
-        } else {
-          video.pause();
-        }
-      });
-    }, { threshold: 0.15 });
-    observer.observe(section);
-  } else if (video) {
-    video.play().catch(() => {});
-  }
+  window.addEventListener('scroll', onScrollOrResize, { passive: true });
+  window.addEventListener('resize', onScrollOrResize, { passive: true });
+
+  onScrollOrResize();
 }
 
 /**
