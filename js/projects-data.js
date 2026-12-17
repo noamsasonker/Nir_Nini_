@@ -26,7 +26,7 @@ const portfolioData = {
       phone: "050-729-9992",
       phoneRaw: "0507299992",
       phoneHref: "tel:0507299992",
-      instagram: "https://www.instagram.com/nir_nini_architect?xtok=cHA1d3Y3anc0cGZt",
+      instagram: "https://www.instagram.com/nir_nini_architecture/",
       tiktok: "https://www.tiktok.com/@nir_nini?_r=1&_t=ZS-9Aa8OF02VYv",
       whatsapp: "https://wa.me/972507299992"
     }

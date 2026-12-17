@@ -587,6 +587,8 @@ html[dir="ltr"] .project-card:hover .caption-arrow {
   padding: 0.3rem 0.8rem;
   border-radius: var(--radius-sm);
   white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
 .lightbox-nav-btn {
@@ -2275,6 +2277,13 @@ html[dir="ltr"] .faq-trigger {
   display: inline-block;
   vertical-align: middle;
   border-radius: 3px;
+}
+
+/* Keep UserWay accessibility button clear of header logo and mobile menu */
+.uwy.userway_p1 .uai,
+.uwy .userway_buttons_wrapper {
+  top: auto !important;
+  bottom: 20px !important;
 }
 
 

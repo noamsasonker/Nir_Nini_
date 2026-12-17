@@ -266,6 +266,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAccordion();
   initCinematicServicesProcess();
   initAccessibilityWidget();
+  initPlaceholderSocialLinks();
 });
 
 /**
@@ -956,13 +957,9 @@ function initCinematicServicesProcess() {
   const stepCards = section.querySelectorAll('.cinematic-step-card');
   const timelineNodes = section.querySelectorAll('.timeline-node');
   const timelineTrackFill = document.getElementById('timeline-track-fill');
-  const showcaseEl = document.getElementById('services-video-showcase') || section;
   const video = document.getElementById('services-scroll-video');
 
   let currentActiveStep = 1;
-  let targetProgress = 0;
-  let currentProgress = 0;
-  let rafId = null;
 
   function updateActiveStep(stepNum) {
     if (stepNum === currentActiveStep) return;
@@ -990,73 +987,22 @@ function initCinematicServicesProcess() {
     updateActiveStep(stepNum);
   }
 
-  function syncVideoToProgress(progress) {
-    if (!video || video.readyState < 1 || !isFinite(video.duration) || video.duration <= 0) {
-      return;
-    }
-    const maxTime = Math.max(0, video.duration - 0.02);
-    const targetTime = Math.max(0, Math.min(maxTime, progress * maxTime));
-    if (!video.seeking && Math.abs(video.currentTime - targetTime) > 0.035) {
-      video.currentTime = targetTime;
-    }
-  }
-
-  function tick() {
-    const diff = targetProgress - currentProgress;
-    if (Math.abs(diff) <= 0.0015) {
-      currentProgress = targetProgress;
-    } else {
-      currentProgress += diff * 0.16;
-    }
-
-    applyUIProgress(currentProgress);
-    syncVideoToProgress(currentProgress);
-
-    if (Math.abs(targetProgress - currentProgress) > 0.0015) {
-      rafId = requestAnimationFrame(tick);
-    } else {
-      rafId = null;
-    }
-  }
-
-  function scheduleTick() {
-    if (!rafId) {
-      rafId = requestAnimationFrame(tick);
-    }
-  }
-
-  function computeScrollProgress() {
-    const vh = window.innerHeight || document.documentElement.clientHeight;
-    const rect = showcaseEl.getBoundingClientRect();
-    const startTop = vh * 0.9;
-    const endTop = vh * 0.12 - rect.height * 0.35;
-    const span = Math.max(1, startTop - endTop);
-    return Math.max(0, Math.min(1, (startTop - rect.top) / span));
-  }
-
-  function onScrollOrResize() {
-    targetProgress = computeScrollProgress();
-    scheduleTick();
-  }
-
   if (video) {
-    video.pause();
-    video.addEventListener('loadedmetadata', () => {
-      video.pause();
-      targetProgress = computeScrollProgress();
-      currentProgress = targetProgress;
-      applyUIProgress(currentProgress);
-      syncVideoToProgress(currentProgress);
-    });
-    video.addEventListener('seeked', () => {
-      syncVideoToProgress(currentProgress);
+    video.addEventListener('timeupdate', () => {
+      if (isFinite(video.duration) && video.duration > 0) {
+        applyUIProgress(video.currentTime / video.duration);
+      }
     });
   }
 
   // Interactive Click on Step Cards or Timeline Nodes
   function handleManualStepClick(stepNum) {
-    targetProgress = stepNum === 1 ? 0 : stepNum / 5;
-    scheduleTick();
+    const targetProgress = stepNum === 1 ? 0 : stepNum / 5;
+    applyUIProgress(targetProgress);
+    if (video && video.readyState >= 1 && isFinite(video.duration) && video.duration > 0) {
+      video.currentTime = Math.min(video.duration - 0.05, Math.max(0, ((stepNum - 1) / 5) * video.duration));
+      video.play().catch(() => {});
+    }
   }
 
   stepCards.forEach(card => {
@@ -1076,18 +1022,46 @@ function initCinematicServicesProcess() {
   });
 
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    targetProgress = 1;
-    currentProgress = 1;
     applyUIProgress(1);
-    syncVideoToProgress(1);
     return;
   }
 
-  window.addEventListener('scroll', onScrollOrResize, { passive: true });
-  window.addEventListener('resize', onScrollOrResize, { passive: true });
+  // Smooth hardware-accelerated play when section is in viewport, pause when offscreen
+  if ('IntersectionObserver' in window && video) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    }, { threshold: 0.15 });
+    observer.observe(section);
+  } else if (video) {
+    video.play().catch(() => {});
+  }
+}
 
-  // Initial sync on load
-  onScrollOrResize();
+/**
+ * Prevent placeholder # links (Facebook / Midrag) from opening broken duplicate tabs
+ */
+function initPlaceholderSocialLinks() {
+  document.querySelectorAll('a.facebook-official-link, a.midrag-official-link').forEach(link => {
+    const href = link.getAttribute('href');
+    if (!href || href === '#') {
+      link.removeAttribute('target');
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const isEn = (document.documentElement.lang || 'he') === 'en';
+        if (link.classList.contains('facebook-official-link')) {
+          showToast(isEn ? 'Facebook page link will be updated soon.' : 'קישור עמוד הפייסבוק יעודכן בקרוב.', 'info');
+        } else {
+          showToast(isEn ? 'Midrag profile link will be updated soon.' : 'קישור פרופיל מדרג יעודכן בקרוב.', 'info');
+        }
+      });
+    }
+  });
 }
 
 
