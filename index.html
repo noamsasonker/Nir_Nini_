@@ -21,8 +21,8 @@
   <script src="https://cdn.userway.org/widget.js" data-account="WUNllwvLbW"></script>
 
   <!-- Core & Component CSS -->
-  <link rel="stylesheet" href="css/style.css?v=20261213">
-  <link rel="stylesheet" href="css/components.css?v=20261213">
+  <link rel="stylesheet" href="css/style.css?v=20261217">
+  <link rel="stylesheet" href="css/components.css?v=20261217">
 </head>
 <body>
   <a href="#main-content" class="skip-link">דלג לתוכן המרכזי</a>
@@ -541,23 +541,21 @@
                  =============================================================== -->
             <div class="cinematic-visual-col">
               
-              <div class="building-clean-showcase">
-                
-                <!-- Architectural Wireframe Underlay (Silhouette of the house) -->
-                <div class="building-layer-wireframe">
-                  <img src="assets/images/projects/estate/estate-facade-main.jpg" alt="מבנה הוילה - קווי תשתית" class="building-img-wireframe" loading="eager">
-                </div>
-
-                <!-- Revealed Photorealistic Render (Smoothly revealed from bottom to top) -->
-                <div class="building-layer-revealed" id="building-revealed-layer" style="clip-path: inset(100% 0 0 0);">
-                  <img src="assets/images/projects/estate/estate-facade-main.jpg" alt="וילה אדריכלית יוקרתית בתכנון ניר ניני" class="building-img-photoreal" loading="eager">
-                </div>
-
-                <!-- Construction Laser Scanline (Sweeps smoothly and fades out completely at the end) -->
-                <div class="building-laser-scanner" id="building-laser-scanner" style="top: 100%;">
-                  <div class="scanner-beam-line"></div>
-                </div>
-
+              <div class="building-clean-showcase" id="services-video-showcase">
+                <video
+                  id="services-scroll-video"
+                  class="services-scroll-video"
+                  src="assets/videos/services-construction.mp4?v=20261217"
+                  muted
+                  playsinline
+                  webkit-playsinline="true"
+                  x5-playsinline="true"
+                  preload="auto"
+                  disablepictureinpicture
+                  disableremoteplayback
+                  poster="assets/images/projects/estate/estate-facade-main.jpg">
+                  <source src="assets/videos/services-construction.mp4?v=20261217" type="video/mp4">
+                </video>
               </div>
 
             </div>
@@ -1039,9 +1037,9 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/projects-data.js?v=20261214c"></script>
-  <script src="js/gallery.js?v=20261214c"></script>
-  <script src="js/main.js?v=20261214c"></script>
+  <script src="js/projects-data.js?v=20261217"></script>
+  <script src="js/gallery.js?v=20261217"></script>
+  <script src="js/main.js?v=20261217"></script>
 
 </body>
 </html>

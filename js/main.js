@@ -956,17 +956,13 @@ function initCinematicServicesProcess() {
   const stepCards = section.querySelectorAll('.cinematic-step-card');
   const timelineNodes = section.querySelectorAll('.timeline-node');
   const timelineTrackFill = document.getElementById('timeline-track-fill');
-  
-  // Building Visual Elements
-  const revealedLayer = document.getElementById('building-revealed-layer');
-  const laserScanner = document.getElementById('building-laser-scanner');
+  const showcaseEl = document.getElementById('services-video-showcase') || section;
+  const video = document.getElementById('services-scroll-video');
 
-  let hasStarted = false;
-  let animationFrameId = null;
   let currentActiveStep = 1;
-
-  // Total duration of continuous animation in milliseconds (~3.5 seconds: fluid, prompt, professional)
-  const TOTAL_DURATION = 3500;
+  let targetProgress = 0;
+  let currentProgress = 0;
+  let rafId = null;
 
   function updateActiveStep(stepNum) {
     if (stepNum === currentActiveStep) return;
@@ -985,104 +981,84 @@ function initCinematicServicesProcess() {
     });
   }
 
-  function applyProgress(progress) {
-    // progress is clamped between 0 and 1
+  function applyUIProgress(progress) {
     const clamped = Math.max(0, Math.min(1, progress));
-    const insetTopPct = (1 - clamped) * 100;
-
-    // Smoothly reveal from bottom to top
-    if (revealedLayer) {
-      revealedLayer.style.clipPath = `inset(${insetTopPct.toFixed(2)}% 0 0 0)`;
-    }
-
-    // Laser scanline follows the reveal line exactly
-    if (laserScanner) {
-      if (clamped >= 1) {
-        laserScanner.style.opacity = '0';
-        laserScanner.style.pointerEvents = 'none';
-      } else {
-        laserScanner.style.opacity = '1';
-        laserScanner.style.top = `${insetTopPct.toFixed(2)}%`;
-      }
-    }
-
-    // Update bottom timeline fill proportionally
     if (timelineTrackFill) {
       timelineTrackFill.style.width = `${(clamped * 100).toFixed(1)}%`;
     }
-
-    // Determine active stage (1 to 5) continuously across the timeline
-    const stepNum = Math.min(5, Math.floor(clamped * 5) + 1);
+    const stepNum = Math.min(5, Math.max(1, Math.floor(clamped * 4.999) + 1));
     updateActiveStep(stepNum);
   }
 
-  function finishAnimation() {
-    if (animationFrameId) {
-      cancelAnimationFrame(animationFrameId);
-      animationFrameId = null;
-    }
-
-    // Guarantee 100% clean final state: only pure, unobstructed house image
-    if (revealedLayer) {
-      revealedLayer.style.clipPath = 'inset(0% 0 0 0)';
-    }
-    if (laserScanner) {
-      laserScanner.style.opacity = '0';
-      laserScanner.style.pointerEvents = 'none';
-    }
-    if (timelineTrackFill) {
-      timelineTrackFill.style.width = '100%';
-    }
-    updateActiveStep(5);
-  }
-
-  function startAutoSequence() {
-    if (hasStarted) return;
-    hasStarted = true;
-
-    // Check prefers-reduced-motion
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      finishAnimation();
+  function syncVideoToProgress(progress) {
+    if (!video || video.readyState < 1 || !isFinite(video.duration) || video.duration <= 0) {
       return;
     }
+    const maxTime = Math.max(0, video.duration - 0.02);
+    const targetTime = Math.max(0, Math.min(maxTime, progress * maxTime));
+    if (!video.seeking && Math.abs(video.currentTime - targetTime) > 0.035) {
+      video.currentTime = targetTime;
+    }
+  }
 
-    let startTime = null;
-
-    function render(currentTime) {
-      if (!startTime) startTime = currentTime;
-      const elapsed = currentTime - startTime;
-      const progress = Math.min(1, elapsed / TOTAL_DURATION);
-
-      applyProgress(progress);
-
-      if (progress < 1) {
-        animationFrameId = requestAnimationFrame(render);
-      } else {
-        finishAnimation();
-      }
+  function tick() {
+    const diff = targetProgress - currentProgress;
+    if (Math.abs(diff) <= 0.0015) {
+      currentProgress = targetProgress;
+    } else {
+      currentProgress += diff * 0.16;
     }
 
-    animationFrameId = requestAnimationFrame(render);
+    applyUIProgress(currentProgress);
+    syncVideoToProgress(currentProgress);
+
+    if (Math.abs(targetProgress - currentProgress) > 0.0015) {
+      rafId = requestAnimationFrame(tick);
+    } else {
+      rafId = null;
+    }
+  }
+
+  function scheduleTick() {
+    if (!rafId) {
+      rafId = requestAnimationFrame(tick);
+    }
+  }
+
+  function computeScrollProgress() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const rect = showcaseEl.getBoundingClientRect();
+    const startTop = vh * 0.9;
+    const endTop = vh * 0.12 - rect.height * 0.35;
+    const span = Math.max(1, startTop - endTop);
+    return Math.max(0, Math.min(1, (startTop - rect.top) / span));
+  }
+
+  function onScrollOrResize() {
+    targetProgress = computeScrollProgress();
+    scheduleTick();
+  }
+
+  if (video) {
+    video.pause();
+    video.addEventListener('loadedmetadata', () => {
+      video.pause();
+      targetProgress = computeScrollProgress();
+      currentProgress = targetProgress;
+      applyUIProgress(currentProgress);
+      syncVideoToProgress(currentProgress);
+    });
+    video.addEventListener('seeked', () => {
+      syncVideoToProgress(currentProgress);
+    });
   }
 
   // Interactive Click on Step Cards or Timeline Nodes
   function handleManualStepClick(stepNum) {
-    if (animationFrameId) {
-      cancelAnimationFrame(animationFrameId);
-      animationFrameId = null;
-    }
-    hasStarted = true;
-
-    // Direct proportional progress (1: 20%, 2: 40%, 3: 60%, 4: 80%, 5: 100%)
-    const targetProgress = stepNum / 5;
-    applyProgress(targetProgress);
-
-    if (stepNum === 5) {
-      finishAnimation();
-    }
+    targetProgress = stepNum === 1 ? 0 : stepNum / 5;
+    scheduleTick();
   }
 
-  // Bind clicks and keyboard on step cards
   stepCards.forEach(card => {
     const stepNum = parseInt(card.getAttribute('data-step'), 10);
     card.addEventListener('click', () => handleManualStepClick(stepNum));
@@ -1094,36 +1070,24 @@ function initCinematicServicesProcess() {
     });
   });
 
-  // Bind clicks on timeline nodes
   timelineNodes.forEach(node => {
     const stepNum = parseInt(node.getAttribute('data-target-step'), 10);
     node.addEventListener('click', () => handleManualStepClick(stepNum));
   });
 
-  // Trigger automatically ONCE when entering viewport
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && !hasStarted) {
-          startAutoSequence();
-          observer.disconnect(); // Runs strictly once per page load
-        }
-      });
-    }, {
-      threshold: 0.15 // Triggers as soon as top 15% of section enters viewport
-    });
-
-    observer.observe(section);
-  } else {
-    // Fallback
-    startAutoSequence();
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    targetProgress = 1;
+    currentProgress = 1;
+    applyUIProgress(1);
+    syncVideoToProgress(1);
+    return;
   }
 
-  // Check if section is already in view on page load
-  const rect = section.getBoundingClientRect();
-  if (rect.top < window.innerHeight * 0.85 && rect.bottom > 0) {
-    startAutoSequence();
-  }
+  window.addEventListener('scroll', onScrollOrResize, { passive: true });
+  window.addEventListener('resize', onScrollOrResize, { passive: true });
+
+  // Initial sync on load
+  onScrollOrResize();
 }
 
 
